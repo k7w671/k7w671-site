@@ -674,8 +674,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
         <button type="button" class="kpi" data-open="shortcuts"><b data-k="sc">0</b><span>اختصار جاهز</span></button>
         <button type="button" class="kpi" data-open="calc"><b data-k="tools">0</b><span>أداة مجانية</span></button>
       </div>
-      <div class="rtick" aria-label="آراء العملاء"><div class="rt-in" id="rtIn"></div></div>
-      <button type="button" class="hero-go" id="heroGo">تصفّح أقسامي ↓</button></div>
+      <div class="rtick" aria-label="آراء العملاء"><div class="rt-in" id="rtIn"></div></div></div>
     </div>
   </div>
 
@@ -1416,7 +1415,7 @@ const WEBAPPS=[
  async function cycle(){for(;;){const w=T(W[i%W.length]);if(rm){el.textContent=w;await new Promise(r=>setTimeout(r,2600))}else{
    const ch=[...w];for(let k=1;k<=ch.length;k++){el.textContent=ch.slice(0,k).join('');await new Promise(r=>setTimeout(r,55))}
    await new Promise(r=>setTimeout(r,2200));for(let k=ch.length;k>0;k--){el.textContent=ch.slice(0,k-1).join('');await new Promise(r=>setTimeout(r,22))}}i++}}
- cycle();document.getElementById('heroGo').onclick=()=>document.getElementById('hub').scrollIntoView({behavior:'smooth',block:'start'});}
+ cycle();}
 
 
 // ===== آخر الأخبار =====
