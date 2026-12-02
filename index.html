@@ -54,7 +54,16 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .wapp ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
 .wapp li{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--muted)}
 .wapp .open{display:block;text-align:center;background:#F2B705;color:#120e02;font-weight:700;border-radius:14px;padding:13px;margin-top:4px}
-.hub .hubt:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}
+
+/* ===== bento layout ===== */
+.hub.bento{grid-auto-rows:calc((min(640px,100vw - 32px) - 14px)/2);grid-auto-flow:dense;max-width:640px}
+.hub.bento .hubt{aspect-ratio:auto;height:100%;width:100%}
+.hub.bento .hubt.tall{grid-row:span 2}
+.hub.bento .hubt.wide{grid-column:span 2}
+.hub.bento .hubt:nth-child(4n+1){border-radius:34px 10px 34px 10px}
+.hub.bento .hubt:nth-child(4n+2){border-radius:10px 34px 10px 34px}
+.hub.bento .hubt:nth-child(4n+3){border-radius:34px 34px 10px 34px}
+.hub.bento .hubt:nth-child(4n){border-radius:10px 34px 34px 34px}
 </style></head><body>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -549,18 +558,18 @@ body.skopen{overflow:hidden}
   <!-- HUB -->
   <section id="hub" class="reveal in">
     <div class="head"><h2>الأقسام</h2></div>
-    <div class="hub">
-      <button type="button" class="hubt" data-open="works" aria-label="أعمالي"><img src="wall/hub/n-works.jpg" alt="أعمالي" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/n-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="webapps" aria-label="تطبيقات ويب"><img src="wall/hub/n-webapps.jpg" alt="تطبيقات ويب" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="skills" aria-label="مهاراتي مع Claude"><img src="wall/hub/n-skills.jpg" alt="مهاراتي مع Claude" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="products" aria-label="منتجات مختارة"><img src="wall/hub/n-products.jpg" alt="منتجات مختارة" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="about" aria-label="بعض ستورياتي"><img src="wall/hub/n-stories.jpg" alt="بعض ستورياتي" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="tips" aria-label="أسرار الآيفون"><img src="wall/hub/n-tips.jpg" alt="أسرار الآيفون" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="shortcuts" aria-label="اختصارات للآيفون"><img src="wall/hub/n-shortcuts.jpg" alt="اختصارات للآيفون" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="apps" aria-label="تطبيقات مميزة"><img src="wall/hub/n-apps.jpg" alt="تطبيقات مميزة" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="walls" aria-label="خلفيات آيفون"><img src="wall/hub/n-walls.jpg" alt="خلفيات آيفون" loading="lazy"></button>
-      <button type="button" class="hubt" data-open="tools" aria-label="أدواتي"><img src="wall/hub/n-tools.jpg" alt="أدواتي" loading="lazy"></button>
+    <div class="hub bento">
+      <button type="button" class="hubt tall" data-open="works" aria-label="أعمالي"><img src="wall/hub/b-works.jpg" alt="أعمالي" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/b-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="webapps" aria-label="تطبيقات ويب"><img src="wall/hub/b-webapps.jpg" alt="تطبيقات ويب" loading="lazy"></button>
+      <button type="button" class="hubt wide" data-open="skills" aria-label="مهاراتي مع Claude"><img src="wall/hub/b-skills.jpg" alt="مهاراتي مع Claude" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="products" aria-label="منتجات مختارة"><img src="wall/hub/b-products.jpg" alt="منتجات مختارة" loading="lazy"></button>
+      <button type="button" class="hubt tall" data-open="about" aria-label="بعض ستورياتي"><img src="wall/hub/b-stories.jpg" alt="بعض ستورياتي" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="tips" aria-label="أسرار الآيفون"><img src="wall/hub/b-tips.jpg" alt="أسرار الآيفون" loading="lazy"></button>
+      <button type="button" class="hubt wide" data-open="shortcuts" aria-label="اختصارات للآيفون"><img src="wall/hub/b-shortcuts.jpg" alt="اختصارات للآيفون" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="apps" aria-label="تطبيقات مميزة"><img src="wall/hub/b-apps.jpg" alt="تطبيقات مميزة" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="walls" aria-label="خلفيات آيفون"><img src="wall/hub/b-walls.jpg" alt="خلفيات آيفون" loading="lazy"></button>
+      <button type="button" class="hubt wide" data-open="tools" aria-label="أدواتي"><img src="wall/hub/b-tools.jpg" alt="أدواتي" loading="lazy"></button>
     </div>
   </section>
 
