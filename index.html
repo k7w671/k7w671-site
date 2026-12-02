@@ -848,7 +848,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
     <div class="tgrid">
       <button type="button" class="tcard" data-tool="date"><span class="e">📅</span><b>تحويل التاريخ</b><small>هجري ⇄ ميلادي</small></button>
       <button type="button" class="tcard" data-tool="age"><span class="e">🎂</span><b>حاسبة العمر</b><small>عمرك بالضبط</small></button>
-      <button type="button" class="tcard" data-tool="vat"><span class="e">🧾</span><b>القيمة المضافة</b><small>ضريبة 15%</small></button>
+      <button type="button" class="tcard" data-tool="vat"><span class="e">🧾</span><b>الضريبة والنسبة</b><small>أي نسبة تختارها</small></button>
       <button type="button" class="tcard" data-tool="pct"><span class="e">٪</span><b>حاسبة النسبة</b><small>نسبة من مبلغ وأكثر</small></button>
       <button type="button" class="tcard" data-tool="disc"><span class="e">🏷️</span><b>حاسبة الخصم</b><small>السعر بعد الخصم</small></button>
       <button type="button" class="tcard" data-tool="calc"><span class="e">🔢</span><b>آلة حاسبة</b><small>بسيطة وسريعة</small></button>
@@ -1446,14 +1446,20 @@ const NEWS=[{"c": "🤖 مفاجأة AI", "bg": "#7c3aed", "t": "هيوماين 
     <div class="r"><span>عشت</span><b>${ar(days)} يوم</b></div><div class="r"><span>ولدت يوم</span><b>${DN[b.getUTCDay()]}</b></div><div class="r"><span>تاريخ ميلادك بالهجري</span><b>${hStr(toH(b))}</b></div>
     <div class="r"><span>عيد ميلادك القادم</span><b>${left===0?'اليوم 🎉':'بعد '+ar(left)+' يوم'}</b></div>`}
   tB.querySelectorAll('select').forEach(x=>x.onchange=calc);calc()}},
- vat:{t:'🧾 حاسبة القيمة المضافة 15%',r(){
-  tB.innerHTML=`<div class="tf"><div class="seg2"><button type="button" class="on" data-m="add">إضافة الضريبة</button><button type="button" data-m="rem">استخراج من المبلغ</button></div>
-   <label id="vL">المبلغ قبل الضريبة (ريال)<input id="vA" type="number" inputmode="decimal" min="0" step="any" placeholder="مثال: 100"></label><div class="tres" id="vOut"></div></div>`;
-  let mode='add';const A=tB.querySelector('#vA'),out=tB.querySelector('#vOut'),L=tB.querySelector('#vL');const f=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-  function calc(){const v=parseFloat(A.value);if(!(v>=0)){out.innerHTML='<div class="big" style="font-size:1rem;color:var(--muted)">اكتب المبلغ</div>';return}
-   let base,tax,tot;if(mode==='add'){base=v;tax=v*.15;tot=v+tax}else{tot=v;base=v/1.15;tax=tot-base}
-   out.innerHTML=`<div class="r"><span>المبلغ بدون ضريبة</span><b>${f(base)} ر.س</b></div><div class="r"><span>الضريبة 15%</span><b>${f(tax)} ر.س</b></div><div class="big">${f(tot)} ر.س</div>`;out.append(copyBtn(()=>`الإجمالي: ${f(tot)} ر.س (الضريبة ${f(tax)})`))}
-  A.oninput=calc;tB.querySelectorAll('.seg2 button').forEach(b=>b.onclick=()=>{tB.querySelectorAll('.seg2 button').forEach(x=>x.classList.toggle('on',x===b));mode=b.dataset.m;L.firstChild.textContent=mode==='add'?'المبلغ قبل الضريبة (ريال)':'المبلغ شامل الضريبة (ريال)';calc()});calc();setTimeout(()=>A.focus(),50)}},
+ vat:{t:'🧾 حاسبة الضريبة والنسبة',r(){
+  tB.innerHTML=`<div class="tf"><div class="seg2" style="flex-wrap:wrap"><button type="button" class="on" data-m="val">النسبة</button><button type="button" data-m="add">إضافة</button><button type="button" data-m="rem">استخراج</button></div>
+   <div class="row3" style="grid-template-columns:1.4fr 1fr"><label id="vL">المبلغ (ريال)<input id="vA" type="number" inputmode="decimal" min="0" step="any" placeholder="مثال: 1500"></label><label>النسبة ٪<input id="vR" type="number" inputmode="decimal" min="0" step="any" value="15"></label></div>
+   <small id="vH" style="color:var(--muted)"></small><div class="tres" id="vOut"></div></div>`;
+  let mode='val';const A=tB.querySelector('#vA'),R=tB.querySelector('#vR'),out=tB.querySelector('#vOut'),L=tB.querySelector('#vL'),H=tB.querySelector('#vH');const f=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const lab={val:['المبلغ (ريال)','كم تساوي النسبة من المبلغ'],add:['المبلغ قبل النسبة (ريال)','يضيف النسبة على المبلغ'],rem:['المبلغ شامل النسبة (ريال)','يفصل النسبة من مبلغ هي داخلة فيه']};
+  function calc(){const v=parseFloat(A.value),r=parseFloat(R.value);L.firstChild.textContent=lab[mode][0];H.textContent=lab[mode][1];
+   if(!(v>=0)||!(r>=0)){out.innerHTML='<div class="big" style="font-size:1rem;color:var(--muted)">اكتب المبلغ والنسبة</div>';return}
+   let html,txt;
+   if(mode==='val'){const x=v*r/100;html=`<div class="r"><span>${r}٪ من ${f(v)}</span><b></b></div><div class="big">${f(x)} ر.س</div><div class="r"><span>الباقي بعد الخصم</span><b>${f(v-x)} ر.س</b></div><div class="r"><span>المجموع بعد الإضافة</span><b>${f(v+x)} ر.س</b></div>`;txt=`${r}% من ${f(v)} = ${f(x)} ر.س`}
+   else if(mode==='add'){const x=v*r/100;html=`<div class="r"><span>المبلغ</span><b>${f(v)} ر.س</b></div><div class="r"><span>النسبة ${r}٪</span><b>${f(x)} ر.س</b></div><div class="big">${f(v+x)} ر.س</div>`;txt=`الإجمالي: ${f(v+x)} ر.س (النسبة ${f(x)})`}
+   else{const base=v/(1+r/100),x=v-base;html=`<div class="r"><span>المبلغ بدون النسبة</span><b>${f(base)} ر.س</b></div><div class="r"><span>النسبة ${r}٪</span><b>${f(x)} ر.س</b></div><div class="big">${f(v)} ر.س</div>`;txt=`بدون النسبة: ${f(base)} ر.س، النسبة: ${f(x)}`}
+   out.innerHTML=html;out.append(copyBtn(()=>txt))}
+  A.oninput=calc;R.oninput=calc;tB.querySelectorAll('.seg2 button').forEach(b=>b.onclick=()=>{tB.querySelectorAll('.seg2 button').forEach(x=>x.classList.toggle('on',x===b));mode=b.dataset.m;calc()});calc();setTimeout(()=>A.focus(),50)}},
  pct:{t:'٪ حاسبة النسبة',r(mode0){
   const M=[['of','كم يساوي ٪ من مبلغ؟'],['ratio','المبلغ كم نسبته من مبلغ ثاني؟'],['disc','السعر بعد الخصم'],['inc','المبلغ بعد زيادة ٪'],['chg','نسبة التغيّر بين مبلغين']];
   tB.innerHTML=`<div class="tf"><label>وش تبي تحسب؟<select id="pM">${M.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select></label><div id="pIn" class="tf"></div><div class="tres" id="pOut"></div></div>`;
