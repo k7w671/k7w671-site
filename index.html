@@ -93,6 +93,17 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 
 .welc{font-size:clamp(1.05rem,4.3vw,1.25rem);font-weight:700;color:var(--gold);margin-top:10px}
 .lifeq{max-width:520px;margin:16px auto 0;padding:14px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--gold);color:var(--muted);font-size:.98rem;line-height:1.9;text-align:start}
+
+/* ===== intro logo ===== */
+.intro{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;transition:opacity .7s ease,visibility .7s;cursor:pointer}
+.intro.out{opacity:0;visibility:hidden}
+.intro .lg{position:relative;width:min(78vw,400px)}
+.intro .lg img{width:100%;display:block;clip-path:inset(0 0 0 100%);animation:write 2s cubic-bezier(.55,.1,.35,1) .25s forwards;filter:drop-shadow(0 6px 22px rgba(242,183,5,.35))}
+.intro .pen{position:absolute;top:8%;bottom:8%;width:3px;border-radius:3px;background:linear-gradient(transparent,#ffe08a,transparent);box-shadow:0 0 18px 6px rgba(242,183,5,.55);right:0;opacity:0;animation:pen 2s cubic-bezier(.55,.1,.35,1) .25s forwards}
+@keyframes write{to{clip-path:inset(0 0 0 0)}}
+@keyframes pen{0%{right:0;opacity:1}92%{opacity:1}100%{right:100%;opacity:0}}
+.intro .skip{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-family:inherit;font-size:.85rem;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.intro .lg img{animation:none;clip-path:none}.intro .pen{display:none}}
 </style></head><body>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -555,6 +566,13 @@ body.skopen{overflow:hidden}
 </head>
 <body>
 
+<div class="intro" id="intro" role="presentation">
+  <div class="lg"><img src="wall/intro/logo-cut.png" alt="تركي بن عبدالله"><span class="pen"></span></div>
+  <button type="button" class="skip" id="introSkip">تخطّي</button>
+</div>
+<script>(function(){var i=document.getElementById('intro');try{if(sessionStorage.getItem('introSeen')){i.remove();return}sessionStorage.setItem('introSeen','1')}catch(e){}
+var done=false;function hide(){if(done)return;done=true;i.classList.add('out');setTimeout(function(){i.remove()},800)}
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(hide,rm?900:2900);i.addEventListener('click',hide)})();</script>
 <header class="top">
   <div class="bar"></div>
   <div class="wrap">
