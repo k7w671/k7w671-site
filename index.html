@@ -56,7 +56,7 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .wapp .open{display:block;text-align:center;background:#F2B705;color:#120e02;font-weight:700;border-radius:14px;padding:13px;margin-top:4px}
 
 /* ===== bento layout ===== */
-.hub.bento{grid-auto-rows:calc((min(640px,100vw - 32px) - 14px)/2);grid-auto-flow:dense;max-width:640px}
+.hub.bento{grid-auto-rows:calc((min(640px,100vw - 62px) - 14px)/2);grid-auto-flow:dense;max-width:640px}
 .hub.bento .hubt{aspect-ratio:auto;height:100%;width:100%}
 .hub.bento .hubt.tall{grid-row:span 2}
 .hub.bento .hubt.wide{grid-column:span 2}
@@ -193,6 +193,16 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .ncard .n-src{font-size:.8rem;color:var(--muted)}
 .ncard .n-go{font-weight:700;font-size:.88rem;color:#120e02;background:var(--gold);border-radius:999px;padding:7px 16px;white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.ncard .n-br{animation:none}}
+
+/* ===== thin section outlines ===== */
+:root{--edge:rgba(255,255,255,.32)}
+:root[data-theme="light"]{--edge:rgba(20,16,8,.28)}
+#news,#hub,#reviews,#contact{border:1px solid var(--edge);border-radius:26px;padding:28px 14px;margin:22px 0}
+.hub.bento .hubt{box-shadow:0 0 0 1px var(--edge),0 12px 30px rgba(0,0,0,.18)}
+.hero .framed{border-color:var(--edge)}
+section.hubsec.open{border:0;border-radius:0}
+.ncard .n-top{flex-wrap:wrap}
+#news,#hub,#reviews,#contact{padding-inline:12px}
 </style></head><body>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
