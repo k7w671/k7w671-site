@@ -39,6 +39,7 @@ section.hubsec.open{display:block;position:fixed;inset:0;z-index:45;background:v
 body.hubopen .hubclose{display:inline-flex}
 body.hubopen{overflow:hidden}
 @media(max-width:380px){.hubt .ov b{font-size:.9rem}}
+body{padding-bottom:0!important}.toTop{bottom:24px!important}
 </style></head><body>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -534,18 +535,16 @@ body.skopen{overflow:hidden}
   <section id="hub" class="reveal in">
     <div class="head"><h2>الأقسام</h2></div>
     <div class="hub">
-      <button type="button" class="hubt" data-open="works"><img src="wall/hub/works.jpg" alt="" loading="lazy"><span class="ov"><b>أعمالي</b><small>تصاميم ومواقع ومشاريع</small></span></button>
-      <button type="button" class="hubt" data-open="skills"><img src="wall/hub/skills.jpg" alt="" loading="lazy"><span class="ov"><b>مهاراتي مع Claude</b><small>T7 وشرايح ومخطط</small></span></button>
-      <button type="button" class="hubt" data-open="about"><img src="wall/hub/stories.jpg" alt="" loading="lazy"><span class="ov"><b>بعض ستورياتي</b><small>من محتواي اليومي</small></span></button>
-      <button type="button" class="hubt" data-open="tips"><img src="wall/hub/tips.jpg" alt="" loading="lazy"><span class="go">جديد</span><span class="ov"><b>أسرار الآيفون</b><small>إعدادات مخفية بالخطوات</small></span></button>
-      <button type="button" class="hubt" data-open="apps"><img src="wall/hub/apps.jpg" alt="" loading="lazy"><span class="ov"><b>تطبيقات مميزة</b><small>مختارة لجوالك</small></span></button>
-      <button type="button" class="hubt" data-open="walls"><img src="wall/hub/walls.jpg" alt="" loading="lazy"><span class="ov"><b>خلفيات آيفون</b><small>احفظها بجودة عالية</small></span></button>
-      <button type="button" class="hubt" data-open="shortcuts"><img src="wall/hub/shortcuts.jpg" alt="" loading="lazy"><span class="ov"><b>اختصارات للآيفون</b><small>أضفها بضغطة</small></span></button>
-      <button type="button" class="hubt" data-open="products"><img src="wall/hub/products.jpg" alt="" loading="lazy"><span class="ov"><b>منتجات مختارة</b><small>عروض نون وعلي إكسبريس</small></span></button>
-      <button type="button" class="hubt" data-open="services"><img src="wall/hub/services.jpg" alt="" loading="lazy"><span class="ov"><b>اطلب خدمتك</b><small>تصميم ومحتوى وحملات</small></span></button>
-      <button type="button" class="hubt" data-open="reviews"><img src="wall/hub/reviews.jpg" alt="" loading="lazy"><span class="ov"><b>آراء العملاء</b><small>وش قالوا عن شغلي</small></span></button>
-      <button type="button" class="hubt" data-open="tools"><img src="wall/hub/tools.jpg" alt="" loading="lazy"><span class="ov"><b>أدواتي</b><small>وش أستخدم</small></span></button>
-      <button type="button" class="hubt" data-open="contact"><img src="wall/hub/contact.jpg" alt="" loading="lazy"><span class="ov"><b>حساباتي</b><small>تابعني وتواصل معي</small></span></button>
+      <button type="button" class="hubt" data-open="walls" aria-label="خلفيات آيفون"><img src="wall/hub/n-walls.jpg" alt="خلفيات آيفون" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="works" aria-label="أعمالي"><img src="wall/hub/n-works.jpg" alt="أعمالي" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="skills" aria-label="مهاراتي مع Claude"><img src="wall/hub/n-skills.jpg" alt="مهاراتي مع Claude" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="about" aria-label="بعض ستورياتي"><img src="wall/hub/n-stories.jpg" alt="بعض ستورياتي" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="tips" aria-label="أسرار الآيفون"><img src="wall/hub/n-tips.jpg" alt="أسرار الآيفون" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="apps" aria-label="تطبيقات مميزة"><img src="wall/hub/n-apps.jpg" alt="تطبيقات مميزة" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="shortcuts" aria-label="اختصارات للآيفون"><img src="wall/hub/n-shortcuts.jpg" alt="اختصارات للآيفون" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="products" aria-label="منتجات مختارة"><img src="wall/hub/n-products.jpg" alt="منتجات مختارة" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/n-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
+      <button type="button" class="hubt" data-open="tools" aria-label="أدواتي"><img src="wall/hub/n-tools.jpg" alt="أدواتي" loading="lazy"></button>
     </div>
   </section>
 
@@ -783,7 +782,7 @@ body.skopen{overflow:hidden}
   </section>
 
   <!-- REVIEWS -->
-  <section id="reviews" class="reveal hubsec">
+  <section id="reviews" class="reveal">
     <div class="head"><span class="pill">تقييمات</span><h2 id="revTitle">آراء العملاء</h2></div>
     <div class="sld" id="sld" aria-roledescription="carousel">
       <button class="arr prv" type="button" aria-label="السابق"><span>→</span></button>
@@ -816,7 +815,7 @@ body.skopen{overflow:hidden}
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="reveal hubsec">
+  <section id="contact" class="reveal">
     <div class="head"><span class="pill">حساباتي</span><h2>تابعني لكل جديد ومفيد</h2></div>
     <div class="socials">
       <a class="soc" href="https://www.instagram.com/k7w671" target="_blank" rel="noopener">
@@ -845,9 +844,6 @@ body.skopen{overflow:hidden}
 
 </main>
 
-<nav class="mnav" aria-label="التنقل">
-  <a href="#works"><span>✨</span>أعمالي</a><a href="#hub"><span>🎁</span>مجانًا</a><a href="#products"><span>🛍️</span>منتجاتي</a><a href="#services"><span>🤝</span>خدماتي</a><a href="#reviews"><span>⭐</span>الآراء</a><a href="#contact"><span>💬</span>تواصل</a>
-</nav>
 <div class="wv" id="wv" role="dialog" aria-modal="true" aria-label="عرض الخلفية">
   <button class="x" type="button" aria-label="إغلاق">✕</button>
   <button class="arr prv" type="button" aria-label="السابق"><span>→</span></button>
@@ -1213,7 +1209,7 @@ const TIPS=[{"ic": "📸", "c": "#007aff", "t": "لقطة شاشة بنقرتي�
 
 
 // ===== مربعات الأقسام: كل مربع يفتح قسمه =====
-{const HUB=['works','skills','about','tips','apps','walls','shortcuts','products','services','reviews','tools','contact'];let openId=null;
+{const HUB=['works','skills','about','tips','apps','walls','shortcuts','products','services','tools'];let openId=null;
  function openSec(id){closeSec(true);const s=document.getElementById(id);if(!s)return;s.classList.add('open','in');s.scrollTop=0;document.body.classList.add('hubopen');openId=id;try{history.pushState({hub:id},'','#'+id);dispatchEvent(new HashChangeEvent('hashchange'))}catch(e){}}
  function closeSec(silent){if(!openId)return;document.getElementById(openId).classList.remove('open');document.body.classList.remove('hubopen');openId=null;
    if(!silent){try{if(history.state&&history.state.hub)history.back()}catch(e){};document.getElementById('hub').scrollIntoView({block:'start'})}}
