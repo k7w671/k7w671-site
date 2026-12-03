@@ -124,6 +124,61 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .tcard .e{font-size:2.4rem;line-height:1}.tcard b{font-size:1.02rem}.tcard small{color:var(--muted);font-size:.78rem}
 .tm{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .tm.on{display:flex}
+/* ===== releases strip ===== */
+.pc.rel{width:214px;height:132px;padding:14px 14px 12px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,var(--card),color-mix(in srgb,var(--card) 70%,#000));text-align:right}
+.pc.rel .ri{font-size:1.7rem;line-height:1}
+.pc.rel h4{font-size:.95rem;margin:0;line-height:1.35;color:var(--text)}
+.pc.rel p{font-size:.74rem;color:var(--muted);margin:2px 0 0;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc.rel .rb{position:absolute;top:12px;left:-30px;transform:rotate(-38deg);background:#E0242F;color:#fff;font-size:.66rem;font-weight:700;padding:3px 34px;box-shadow:0 2px 8px rgba(224,36,47,.45);letter-spacing:.2px}
+.pc.rel .rd{position:absolute;bottom:12px;left:14px;font-size:.64rem;color:var(--gold);opacity:.85}
+.pc.rel em{font-style:normal}.pc.rel i{font-style:normal}
+
+/* ===== smart socials ===== */
+#contact .socials{display:none}
+.smart{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:560px;margin:0 auto}
+.spill{display:flex;align-items:center;gap:10px;direction:ltr;background:var(--card);border:1px solid var(--gold-soft);border-radius:999px;padding:8px 10px 8px 16px;color:var(--text);text-decoration:none;max-width:100%;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.spill i{font-style:normal;color:var(--gold);font-weight:700}
+.spill code{font-family:ui-monospace,Menlo,monospace;font-size:.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spill code b{color:var(--gold);font-weight:700}
+.spill .si{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold);flex:none}
+.spill .si svg{width:17px;height:17px;fill:#120e02}
+.smart small{color:var(--muted);font-size:.8rem}
+.srow{display:flex;gap:6px;overflow-x:auto;max-width:100%;padding:6px 4px;scrollbar-width:none;justify-content:safe center}
+.srow::-webkit-scrollbar{display:none}
+.sbtn{flex:none;width:72px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px 8px;border-radius:18px;border:1px solid transparent;background:none;color:var(--muted);font:inherit;font-size:.72rem;cursor:pointer;transition:.25s}
+.sbtn span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line)}
+.sbtn svg{width:20px;height:20px;fill:var(--muted);transition:.25s}
+.sbtn.on{border-color:var(--gold-soft);background:color-mix(in srgb,var(--gold) 10%,transparent);color:var(--text)}
+.sbtn.on span{background:var(--gold);border-color:var(--gold)}
+.sbtn.on svg{fill:#120e02}
+
+/* ===== shortcuts tiles ===== */
+.scgrid{width:100%;display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,112px);grid-auto-columns:calc(50% - 6px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none;max-width:560px;margin:0 auto}
+.scgrid::-webkit-scrollbar{display:none}
+#scBox.scgrid{width:100%!important;margin-inline:auto!important}
+.pc.rel .rd{display:none}
+.sct{position:relative;scroll-snap-align:start;border-radius:22px;overflow:hidden;background:linear-gradient(140deg,var(--c1),var(--c2));color:#fff;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 22px rgba(0,0,0,.25);transition:transform .2s}
+.sct:active{transform:scale(.97)}
+.sct::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.18),transparent 45%,rgba(0,0,0,.18))}
+.sct img{position:absolute;top:12px;left:12px;width:34px;height:34px;border-radius:9px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:1}
+.sct b{position:absolute;right:14px;bottom:12px;left:12px;font-size:.92rem;line-height:1.35;text-align:right;text-shadow:0 1px 6px rgba(0,0,0,.35);z-index:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.schint{text-align:center;color:var(--muted);font-size:.8rem;margin-top:4px}
+
+/* ===== coverflow (right/left peek) ===== */
+html{--cfd:1}html[dir="rtl"]{--cfd:-1}
+.cfw{overflow-x:clip}
+.cf{overflow:visible!important}
+.cf.works,.cf.apps,.cf.svcs{width:74%!important;max-width:420px;margin-inline:auto!important}
+.cf>.cur,.cf>.on{z-index:3}
+.cf>.p1,.cf>.n1,.cf>.p2,.cf>.n2{visibility:visible!important;cursor:pointer;filter:brightness(.55) saturate(.8);transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s,filter .5s,visibility .5s!important}
+.cf>.n1{opacity:.9!important;z-index:2;transform:translateX(calc(var(--cfd)*60%)) scale(.84)!important}
+.cf>.p1{opacity:.9!important;z-index:2;transform:translateX(calc(var(--cfd)*-60%)) scale(.84)!important}
+.cf>.n2{opacity:.45!important;z-index:1;transform:translateX(calc(var(--cfd)*100%)) scale(.7)!important}
+.cf>.p2{opacity:.45!important;z-index:1;transform:translateX(calc(var(--cfd)*-100%)) scale(.7)!important}
+.cf>.p1 *,.cf>.n1 *,.cf>.p2 *,.cf>.n2 *{pointer-events:none}
+.wsl .arr,#stsl .arr{z-index:6}
+@media (prefers-reduced-motion:reduce){.cf>*{transition:none!important}}
+
 .knowme{position:relative;z-index:1;margin:10px auto 0;display:inline-block;background:none;border:0;color:var(--gold);font:inherit;font-weight:700;font-size:.98rem;cursor:pointer;padding:6px 10px;border-bottom:1px dashed var(--gold-soft)}
 .knowme:hover{border-bottom-style:solid}
 .abx h3{font-size:1.9rem;text-align:center;margin:6px 0 0}
@@ -212,7 +267,7 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 /* ===== thin section outlines ===== */
 :root{--edge:rgba(255,255,255,.32)}
 :root[data-theme="light"]{--edge:rgba(20,16,8,.28)}
-#news,#hub,#reviews,#contact{border:1px solid var(--edge);border-radius:26px;padding:28px 14px;margin:22px 0}
+#news,#hub,#webapps,#shortcuts,#reviews,#contact{border:1px solid var(--edge);border-radius:26px;padding:28px 14px;margin:22px 0}
 .hub.bento .hubt{box-shadow:0 0 0 1px var(--edge),0 12px 30px rgba(0,0,0,.18)}
 .hero .framed{border-color:var(--edge)}
 section.hubsec.open{border:0;border-radius:0}
@@ -743,11 +798,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
       <button type="button" class="hubt tall" data-open="works" aria-label="أعمالي"><img src="wall/hub/p-works.jpg" alt="أعمالي" loading="lazy"></button>
       <button type="button" class="hubt sq" data-open="tips" aria-label="أسرار الآيفون"><img src="wall/hub/p-tips.jpg" alt="أسرار الآيفون" loading="lazy"></button>
       <button type="button" class="hubt sq" data-open="apps" aria-label="تطبيقات مميزة"><img src="wall/hub/p-apps.jpg" alt="تطبيقات مميزة" loading="lazy"></button>
-      <button type="button" class="hubt wide" data-open="shortcuts" aria-label="اختصارات للآيفون"><img src="wall/hub/p-shortcuts.jpg" alt="اختصارات للآيفون" loading="lazy"></button>
       <button type="button" class="hubt wide" data-open="calc" aria-label="أدوات مجانية"><img src="wall/hub/p-calc.jpg" alt="أدوات مجانية" loading="lazy"></button>
       <button type="button" class="hubt sq" data-open="walls" aria-label="خلفيات آيفون"><img src="wall/hub/p-walls.jpg" alt="خلفيات آيفون" loading="lazy"></button>
-      <button type="button" class="hubt sq" data-open="webapps" aria-label="تطبيقات ويب"><img src="wall/hub/p-webapps.jpg" alt="تطبيقات ويب" loading="lazy"></button>
-      <button type="button" class="hubt wide" data-open="tools" aria-label="أدواتي"><img src="wall/hub/p-tools.jpg" alt="أدواتي" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="tools" aria-label="أدواتي"><img src="wall/hub/p-tools.jpg" alt="أدواتي" loading="lazy"></button>
       <button type="button" class="hubt tall" data-open="about" aria-label="بعض ستورياتي"><img src="wall/hub/p-stories.jpg" alt="بعض ستورياتي" loading="lazy"></button>
       <button type="button" class="hubt sq" data-open="products" aria-label="منتجات مختارة"><img src="wall/hub/p-products.jpg" alt="منتجات مختارة" loading="lazy"></button>
       <button type="button" class="hubt sq" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/p-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
@@ -909,10 +962,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
 
 
   <!-- WEB APPS -->
-  <section id="webapps" class="reveal hubsec">
-    <div class="head"><span class="pill">تطبيقاتي</span><h2>تطبيقات ويب</h2><p>تطبيقات صممتها تشتغل من المتصفح مباشرة، بدون تحميل</p></div>
-    <div class="webapps" id="waBoxApps"></div>
-  </section>
+  
 
   <!-- FREE TOOLS -->
   <section id="calc" class="reveal hubsec">
@@ -954,12 +1004,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
   </section>
 
   <!-- SHORTCUTS -->
-  <section id="shortcuts" class="reveal hubsec">
-    <div class="head"><img class="sc-logo" src="wall/shortcuts.png" alt=""><span class="pill">اختصارات</span><h2>اختصارات للآيفون</h2><p>اختصارات جاهزة تسهّل يومك، اضغط وأضفها لجوالك مباشرة</p></div>
-    <div class="apps" id="scBox"></div>
-    <div class="wknav" id="scnav"><button type="button" class="prv" aria-label="السابق"><span>→</span></button><span class="cnt" aria-live="polite"></span><button type="button" class="nxt" aria-label="التالي"><span>←</span></button></div>
-    <p class="app-note">الاختصارات تفتح في تطبيق «الاختصارات» على الآيفون</p>
-  </section>
+  
 
   <!-- PRODUCTS -->
   <section id="products" class="reveal hubsec">
@@ -1008,6 +1053,18 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
   </section>
 
   <!-- REVIEWS -->
+  <section id="webapps" class="reveal solo">
+    <div class="head"><span class="pill">تطبيقاتي</span><h2>تطبيقات ويب</h2><p>تطبيقات صممتها تشتغل من المتصفح مباشرة، بدون تحميل</p></div>
+    <div class="webapps" id="waBoxApps"></div>
+  </section>
+
+  <section id="shortcuts" class="reveal solo">
+    <div class="head"><img class="sc-logo" src="wall/shortcuts.png" alt=""><span class="pill">اختصارات</span><h2>اختصارات للآيفون</h2><p>اختصارات جاهزة تسهّل يومك، اضغط وأضفها لجوالك مباشرة</p></div>
+    <div class="apps" id="scBox"></div>
+    <div class="wknav" id="scnav"><button type="button" class="prv" aria-label="السابق"><span>→</span></button><span class="cnt" aria-live="polite"></span><button type="button" class="nxt" aria-label="التالي"><span>←</span></button></div>
+    <p class="app-note">الاختصارات تفتح في تطبيق «الاختصارات» على الآيفون</p>
+  </section>
+
   <section id="reviews" class="reveal">
     <div class="head"><span class="pill">تقييمات</span><h2 id="revTitle">آراء العملاء</h2></div>
     <div class="sld" id="sld" aria-roledescription="carousel">
@@ -1043,6 +1100,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
   <!-- CONTACT -->
   <section id="contact" class="reveal">
     <div class="head"><span class="pill">حساباتي</span><h2>تابعني لكل جديد ومفيد</h2></div>
+    <div class="smart"><a class="spill" id="spill" target="_blank" rel="noopener"><span class="si"></span><code></code><i>‹</i></a><small>اختر حسابًا — يتغيّر الرابط أمامك، واضغط عليه يفتح</small><div class="srow" id="srow"></div></div>
     <div class="socials">
       <a class="soc" href="https://www.instagram.com/k7w671" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg>
@@ -1317,9 +1375,19 @@ try{if(localStorage.getItem('lang')==='en')setLang('en')}catch(e){}
 
 
 
+
+function cf(list,k,nav){const P=list[0]&&list[0].parentElement;if(!P)return;P.classList.add('cf');P.parentElement.classList.add('cfw');P._nav=nav;P._k=k;const L=list.length;
+ list.forEach((e,n)=>{e.classList.remove('p1','n1','p2','n2');if(L<2||n===k)return;let d=(n-k+L)%L;if(d>L/2)d-=L;
+  if(d===1)e.classList.add('n1');else if(d===-1)e.classList.add('p1');else if(L>4&&d===2)e.classList.add('n2');else if(L>4&&d===-2)e.classList.add('p2')})}
+document.addEventListener('click',e=>{const c=e.target.closest('.cf>.n1,.cf>.p1,.cf>.n2,.cf>.p2');if(!c)return;e.preventDefault();e.stopPropagation();
+ const P=c.parentElement,s=c.classList.contains('n1')?1:c.classList.contains('p1')?-1:c.classList.contains('n2')?2:-2;P._nav&&P._nav(P._k+s)},true);
+
+function goSec(t){if(t==='#knowMe'){document.getElementById('knowMe')?.click();return}
+ const b=document.querySelector(`.hubt[data-open="${t}"]`);if(b){b.click();return}
+ const s=document.getElementById(t.replace('#',''));s&&s.scrollIntoView({behavior:'smooth',block:'start'})}
 // ===== تصفح الخدمات يمين ويسار =====
 {const box=document.querySelector('.svcs'),list=[...box.querySelectorAll('.svc')],nav=document.getElementById('svnav'),cnt=nav.querySelector('.cnt');let k=0;
- const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
+ const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
  let x0=0,y0=0,sw=false;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY;sw=false},{passive:true});
  box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){sw=true;const rtl=document.documentElement.dir!=='ltr';go(k+((dx>0)===rtl?1:-1))}});
@@ -1330,6 +1398,10 @@ try{if(localStorage.getItem('lang')==='en')setLang('en')}catch(e){}
 // ===== تطبيقات مجانية لفترة: أضف التطبيقات هنا =====
 const APPS=[
   // {name:"اسم التطبيق", en:"English name", url:"رابط App Store", old:"السعر قبل", until:"ينتهي العرض", icon:"wall/icon.jpg"}
+  {name:"Claude", en:"مساعد ذكاء اصطناعي من Anthropic", icon:"wall/app-claude.png", url:"https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684?l=ar"},
+  {name:"ChatGPT", en:"مساعد ذكاء اصطناعي من OpenAI", icon:"wall/app-chatgpt.png", url:"https://apps.apple.com/sa/app/chatgpt/id6448311069?l=ar"},
+  {name:"Google Gemini", en:"مساعد Google الذكي", icon:"wall/app-gemini.png", url:"https://apps.apple.com/sa/app/google-gemini/id6477489729?l=ar"},
+  {name:"CapCut", en:"مونتاج الفيديو والصور", icon:"wall/app-capcut.png", url:"https://apps.apple.com/sa/app/capcut-photo-video-editor/id1500855883?l=ar"},
   {name:"ترتيب", en:"Tartib", icon:"wall/app-tartib.png", url:"https://apps.apple.com/sa/app/tartib-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8/id6779838575?l=ar"},
   {name:"Mockup", en:"تصميم UI UX", icon:"wall/app-mockup.png", url:"https://apps.apple.com/sa/app/mockup-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-ui-ux/id1527554407?l=ar"},
   {name:"Widgetsmith", en:"ويدجت للشاشة الرئيسية", icon:"wall/app-widgetsmith.png", url:"https://apps.apple.com/sa/app/widgetsmith/id1523682319?l=ar"},
@@ -1343,7 +1415,7 @@ const APPS=[
    const pr=document.createElement('div');pr.className='pr';if(a.old){const o=document.createElement('span');o.className='old';o.textContent=a.old;pr.append(o)}const f=document.createElement('span');f.className='free';f.textContent='مجاني';pr.append(f);
    c.append(ic,h,en,pr);if(a.until){const u=document.createElement('span');u.className='until';u.textContent='⏳ '+a.until;c.append(u)}
    const dl=document.createElement('a');dl.className='dl';dl.target='_blank';dl.rel='noopener';if(/^https:\/\/apps\.apple\.com\//.test(a.url))dl.href=a.url;dl.innerHTML=apple+'<span>حمّل من App Store</span>';c.append(document.createElement('br'),dl);box.append(c)});
- const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
+ const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
  if(list.length<2)nav.style.display='none';
  let x0=0;box.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
@@ -1389,7 +1461,7 @@ const SHORTCUTS=[
  const SC_OK=SHORTCUTS.filter(a=>/^https:\/\/www\.icloud\.com\/shortcuts\/[0-9a-f]{32}$/.test(a.url)||/^https:\/\/apps\.apple\.com\/.+\/id\d+/.test(a.url));
  if(!SC_OK.length){const c=card({name:'قريبًا',desc:'اختصارات مفيدة بتنزل هنا قريبًا، تابعني عشان توصلك أول بأول'});c.classList.add('soon');box.append(c)}
  else SC_OK.forEach(a=>box.append(card(a)));
- const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
+ const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);if(list.length<2)nav.style.display='none';
  let x0=0;box.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
  go(0)}
@@ -1415,7 +1487,7 @@ const PRODUCTS=[
    return c};
  if(!PRODUCTS.length){const c=card({name:'قريبًا',desc:'منتجات مختارة بعناية بتنزل هنا قريبًا',icon:'🛍️'});box.append(c)}
  else PRODUCTS.forEach(a=>box.append(card(a)));
- const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
+ const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);if(list.length<2)nav.style.display='none';
  let x0=0;box.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
  go(0)}
@@ -1438,14 +1510,14 @@ const TIPS=[{"ic": "📸", "c": "#007aff", "t": "لقطة شاشة بنقرتي�
   ios.append(bar,g);c.append(ios);
   const ol=el('ol','steps-l');tp.steps.forEach(x=>ol.append(el('li',null,x)));c.append(ol);
   if(tp.note)c.append(el('div','tip-note','ℹ️ '+tp.note));box.append(c)});
- const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
+ const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
  let x0=0;box.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
  go(0)}
 
 
 // ===== مربعات الأقسام: كل مربع يفتح قسمه =====
-{const HUB=['works','services','webapps','skills','products','about','tips','shortcuts','apps','walls','tools','calc'];let openId=null;
+{const HUB=['works','services','skills','products','about','tips','apps','walls','tools','calc'];let openId=null;
  function openSec(id){closeSec(true);const s=document.getElementById(id);if(!s)return;s.classList.add('open','in');s.scrollTop=0;document.body.classList.add('hubopen');openId=id;try{history.pushState({hub:id},'','#'+id);dispatchEvent(new HashChangeEvent('hashchange'))}catch(e){}}
  function closeSec(silent){if(!openId)return;document.getElementById(openId).classList.remove('open');document.body.classList.remove('hubopen');openId=null;
    if(!silent){try{if(history.state&&history.state.hub)history.back()}catch(e){};document.getElementById('hub').scrollIntoView({block:'start'})}}
@@ -1603,7 +1675,7 @@ const NCAT={"sa": ["🇸🇦", "السعودية", "#16a34a"], "def": ["🛡️"
 // ===== تصفح الأعمال يمين ويسار =====
 const worksEl=document.querySelector('.works'),wkCnt=document.querySelector('#works .wknav .cnt');let wkList=[],wk=0;
 function wkBuild(){wkList=[...worksEl.querySelectorAll('.work:not(.hide)')];wkGo(0)}
-function wkGo(i){if(!wkList.length)return;wk=(i+wkList.length)%wkList.length;worksEl.querySelectorAll('.work').forEach(w=>w.classList.remove('on'));wkList[wk].classList.add('on');
+function wkGo(i){if(!wkList.length)return;wk=(i+wkList.length)%wkList.length;worksEl.querySelectorAll('.work').forEach(w=>w.classList.remove('on'));wkList[wk].classList.add('on');worksEl.querySelectorAll('.work').forEach(w=>w.classList.remove('p1','n1','p2','n2'));cf(wkList,wk,wkGo);
   wkCnt.innerHTML='<b>'+(wk+1)+'</b> / '+wkList.length}
 document.querySelector('#works .wknav .nxt').onclick=()=>wkGo(wk+1);document.querySelector('#works .wknav .prv').onclick=()=>wkGo(wk-1);
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',wkBuild));
@@ -1625,7 +1697,7 @@ const STORIES=[["wall/st/s1.webp", "ذكاء اصطناعي"], ["wall/st/s3.webp
   const im=document.createElement('img');im.src=f;im.alt=tag;im.loading=i<2?'eager':'lazy';b.append(im);b.onclick=()=>{L=STORIES.map(x=>x[0]);I=i;show();lb.classList.add('on');lb.querySelector('.cap').textContent=''};
   const t=document.createElement('b');t.textContent=tag;c.append(b,t);stage.append(c);
   const d=document.createElement('button');d.type='button';d.setAttribute('aria-label',String(i+1));d.onclick=()=>go(i);dots.append(d)});
- const go=i=>{k=(i+STORIES.length)%STORIES.length;[...stage.children].forEach((e,n)=>e.classList.toggle('on',n===k));[...dots.children].forEach((e,n)=>e.classList.toggle('on',n===k))};
+ const go=i=>{k=(i+STORIES.length)%STORIES.length;[...stage.children].forEach((e,n)=>e.classList.toggle('on',n===k));cf([...stage.children],k,go);[...dots.children].forEach((e,n)=>e.classList.toggle('on',n===k))};
  sl.querySelector('.nxt').onclick=()=>go(k+1);sl.querySelector('.prv').onclick=()=>go(k-1);
  let x0=0;sl.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});sl.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
  go(0)}
@@ -1640,7 +1712,7 @@ WALLS.forEach((w,i)=>{const c=document.createElement('div');c.className='wc';
   const t=document.createElement('b');t.textContent=w.ar;const sm=document.createElement('small');sm.textContent=w.dim;
   c.append(b,t,sm);wstage.append(c);
   const d=document.createElement('button');d.type='button';d.setAttribute('aria-label',String(i+1));d.onclick=()=>wgo(i);wdots.append(d)});
-function wgo(i){wi=(i+WALLS.length)%WALLS.length;[...wstage.children].forEach((e,k)=>e.classList.toggle('on',k===wi));[...wdots.children].forEach((e,k)=>e.classList.toggle('on',k===wi))}
+function wgo(i){wi=(i+WALLS.length)%WALLS.length;[...wstage.children].forEach((e,k)=>e.classList.toggle('on',k===wi));cf([...wstage.children],wi,wgo);[...wdots.children].forEach((e,k)=>e.classList.toggle('on',k===wi))}
 const wsl=document.getElementById('wsl');wsl.querySelector('.nxt').onclick=()=>wgo(wi+1);wsl.querySelector('.prv').onclick=()=>wgo(wi-1);
 function swipe(el,fn){let x0=0;el.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});el.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40){const rtl=document.documentElement.dir!=='ltr';fn((d>0)===rtl?1:-1)}})}
 swipe(wsl,k=>wgo(wi+k));wgo(0);
@@ -1696,30 +1768,30 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 
 // ===== عدّادات الهيرو + شريط الآراء =====
-addEventListener('DOMContentLoaded',()=>setTimeout(()=>{const N={works:document.querySelectorAll('.works .work').length,walls:(typeof WALLS!=='undefined'?WALLS.length:0),sc:document.querySelectorAll('#scBox .app').length,tools:document.querySelectorAll('.tcard').length};
+addEventListener('DOMContentLoaded',()=>setTimeout(()=>{const N={works:document.querySelectorAll('.works .work').length,walls:(typeof WALLS!=='undefined'?WALLS.length:0),sc:document.querySelectorAll('#scBox .app,#scBox .sct').length,tools:document.querySelectorAll('.tcard').length};
  const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
  document.querySelectorAll('.kpi b[data-k]').forEach(b=>{const t=N[b.dataset.k]||0;if(rm){b.textContent=t;return}let st=null;const go=ts=>{st=st||ts;const k=Math.min((ts-st)/1400,1);b.textContent=Math.round(t*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)});
- document.querySelectorAll('.kpi').forEach(k=>k.onclick=()=>{const t=document.querySelector(`.hubt[data-open="${k.dataset.open}"]`);t&&t.click()});
+ document.querySelectorAll('.kpi').forEach(k=>k.onclick=()=>goSec(k.dataset.open));
  const rt=document.getElementById('rtIn');const mk=()=>REVIEWS.forEach(r=>{const d=document.createElement('div');d.className='rq';const st=document.createElement('span');st.className='st';st.textContent='★'.repeat(r.stars||5);
    const tx=document.createElement('span');{let s=(EN()&&r.en?r.en:r.text);if(s.length>70)s=s.slice(0,68).trim()+'…';tx.textContent='«'+s+'»'};const nm=document.createElement('b');nm.textContent='— '+T(r.name);d.append(st,tx,nm);rt.append(d)});
  if(typeof REVIEWS!=='undefined'&&REVIEWS.length){mk();mk()}else rt.parentElement.remove();
  document.querySelector('.rtick').addEventListener('click',()=>{const r=document.getElementById('reviews');r&&r.scrollIntoView({behavior:'smooth',block:'start'})});},0));
 
 addEventListener('DOMContentLoaded',()=>setTimeout(()=>{
- const P=[
-  ['wall/char/p-wave.webp','حيّاك الله.. تعرّف عليّ 👋','Welcome! Get to know me 👋','about'],
-  ['wall/t9.webp','خلفيات تخطف العين 🖼️','Eye-catching wallpapers 🖼️','walls'],
-  ['wall/char/p-phone.webp','أسرار آيفون ما تعرفها 📱','iPhone secrets you missed 📱','tips'],
-  ['wall/char/p-point.webp','شوف وش سوّيت 👉','See what I built 👉','works'],
-  ['wall/t10.webp','خلفية جديدة كل أسبوع ✨','A new wallpaper every week ✨','walls'],
-  ['wall/char/p-thumbs.webp','اختصارات توفّر وقتك ⚡','Shortcuts that save time ⚡','shortcuts'],
-  ['wall/char/p-arms.webp','أدوات مجانية بضغطة 🧮','Free tools, one tap 🧮','calc'],
-  ['wall/t11.webp','جوالك يستاهل أحلى 💛','Your phone deserves better 💛','walls'],
-  ['wall/char/p-heart.webp','رأيك يفرق معي 🤍','Your opinion matters 🤍','#reviews']];
- const box=document.getElementById('ptIn');if(!box)return;
- const mk=()=>P.forEach(([src,ar,en,go])=>{const c=document.createElement('div');c.className='pc';c.setAttribute('role','button');
-   const im=document.createElement('img');im.src=src;im.alt='';im.loading='lazy';const s=document.createElement('span');s.textContent=EN()?en:ar;c.append(im,s);
-   c.onclick=()=>{if(go[0]==='#'){const r=document.querySelector(go);r&&r.scrollIntoView({behavior:'smooth',block:'start'});return}const t=document.querySelector(`.hubt[data-open="${go}"]`);t&&t.click()};box.append(c)});
+ const R=[
+  ['🧩','الاختصارات بشكل جديد','بطاقات ملوّنة وتصفّح بالسحب','تحديث','shortcuts'],
+  ['🌐','تطبيقات الويب بقسم مستقل','قسم خاص فوق آراء العملاء','قسم جديد','webapps'],
+  ['🔗','روابط حساباتي بشكل جديد','اختر الحساب ويظهر رابطه','تحديث','contact'],
+  ['📲','تطبيقات جديدة','Claude و ChatGPT و Gemini و CapCut','جديد','apps'],
+  ['🎠','عرض يمين ويسار','تصفّح الأقسام بطريقة أجمل','تحديث','walls'],
+  ['⚡','4 اختصارات جديدة','تحميل الفيديوهات، الأذكار، QR','جديد','shortcuts'],
+  ['🙋‍♂️','زر «تعرّف عليّ»','نبذة قصيرة عني','جديد','#knowMe'],
+  ['🧮','أدوات مجانية','تاريخ، عمر، ضريبة، خصم','إصدار جديد','calc']];
+ const box=document.getElementById('ptIn');if(!box)return;box.parentElement.setAttribute('aria-label','آخر تحديثات الموقع');
+ const mk=()=>R.forEach(([ic,t,d,tag,go])=>{const c=document.createElement('div');c.className='pc rel';c.setAttribute('role','button');
+   c.innerHTML='<i class="rb"></i><em class="rd">ديسمبر 2026</em><div class="ri"></div><div><h4></h4><p></p></div>';
+   c.querySelector('.rb').textContent=tag;c.querySelector('.ri').textContent=ic;c.querySelector('h4').textContent=t;c.querySelector('p').textContent=d;
+   c.onclick=()=>goSec(go);box.append(c)});
  mk();mk();
 },0));
 
@@ -1742,6 +1814,28 @@ addEventListener('load',()=>setTimeout(()=>{
    requestAnimationFrame(step)};requestAnimationFrame(step)};
  run('.rtick',38,true);run('.ptick',45,false);
 },300));
+
+addEventListener('DOMContentLoaded',()=>setTimeout(()=>{const box=document.getElementById('scBox');if(!box||typeof SHORTCUTS==='undefined')return;
+ const C=[['#C9786F','#9E4F48'],['#D8C27A','#A88E3E'],['#7FA0B8','#4E6F88'],['#86A97B','#557A4B'],['#B79AC8','#80639A'],['#D59A6A','#A56A3B'],['#7DB3AE','#4A827D'],['#C98BA6','#975A75']];
+ const L=SHORTCUTS.filter(a=>/^https:\/\/www\.icloud\.com\/shortcuts\/[0-9a-f]{32}$/.test(a.url)||/^https:\/\/apps\.apple\.com\//.test(a.url));
+ box.className='scgrid';box.innerHTML='';
+ L.forEach((a,i)=>{const t=document.createElement('a');t.className='sct';t.href=a.url;t.target='_blank';t.rel='noopener';const c=C[i%C.length];t.style.setProperty('--c1',c[0]);t.style.setProperty('--c2',c[1]);
+  const im=document.createElement('img');im.src=a.icon||'wall/shortcuts.png';im.alt='';const b=document.createElement('b');b.textContent=a.name;t.append(im,b);box.append(t)});
+ const nav=document.getElementById('scnav');if(nav)nav.remove();
+ const n=document.querySelector('#shortcuts .app-note');if(n)n.textContent='اسحب يمين ويسار ← اضغط على الاختصار ويفتح في تطبيق «الاختصارات»';
+},0));
+
+{const row=document.getElementById('srow'),pill=document.getElementById('spill');if(row&&pill){
+ const S=[...document.querySelectorAll('#contact .soc')].map(a=>({href:a.href,svg:a.querySelector('svg').outerHTML,name:a.querySelector('b').textContent}));
+ let k=0,auto=true;
+ const show=i=>{k=(i+S.length)%S.length;const s=S[k];pill.href=s.href;pill.querySelector('.si').innerHTML=s.svg;
+  const u=s.href.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');const p=u.split('/');const last=p.pop();
+  pill.querySelector('code').innerHTML='';const c=pill.querySelector('code');c.append(document.createTextNode(p.join('/')+(p.length?'/':'')));const b=document.createElement('b');b.textContent=last;c.append(b);
+  [...row.children].forEach((e,n)=>e.classList.toggle('on',n===k))};
+ S.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='sbtn';b.innerHTML='<span>'+s.svg+'</span>';b.append(document.createTextNode(s.name));
+  b.onclick=()=>{auto=false;if(k===i){window.open(s.href,'_blank','noopener')}else show(i)};row.append(b)});
+ show(0);setInterval(()=>{if(auto&&!document.hidden)show(k+1)},2600);
+ pill.addEventListener('click',()=>auto=false);}}
 </script>
 </body>
 </html>
