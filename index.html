@@ -185,7 +185,10 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .wknav{gap:0!important}
 @media(max-width:560px){.sld,.wsl,.ststage{width:100%!important}}
 .ncard.p1,.ncard.n1,.ncard.p2,.ncard.n2{display:flex!important;position:absolute!important;top:0;left:0;right:0}
-#nwBox.cf{width:80%!important}
+#nwBox.cf{width:70%!important;max-width:400px}
+.nwrap{overflow-x:clip}
+#nwBox.cf>.n1{transform:translateX(calc(var(--cfd)*36%)) scale(.86)!important}#nwBox.cf>.p1{transform:translateX(calc(var(--cfd)*-36%)) scale(.86)!important}
+#nwBox.cf>.n2{transform:translateX(calc(var(--cfd)*60%)) scale(.74)!important}#nwBox.cf>.p2{transform:translateX(calc(var(--cfd)*-60%)) scale(.74)!important}
 html{--cfd:1}html[dir="rtl"]{--cfd:-1}
 .cfw{overflow-x:clip}
 .cf{overflow:visible!important}
