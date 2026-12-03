@@ -172,17 +172,14 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .kpi b::before{content:"+";font-size:.75em;opacity:.8}
 .kpi span{font-size:.72rem;color:var(--muted)}
 @media(max-width:380px){.kpi b{font-size:1.3rem}.kpi span{font-size:.66rem}}
-.rtick{direction:ltr;margin:16px -20px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.rt-in{display:flex;gap:12px;width:max-content;animation:rt 40s linear infinite;padding:6px 0;will-change:transform}
-.rtick:hover .rt-in{animation-play-state:paused}
-@keyframes rt{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+.rtick{direction:ltr;margin:16px -20px 0;overflow:hidden;scrollbar-width:none}
+.rt-in{display:flex;gap:12px;width:max-content;padding:6px 0}
 .rq{direction:rtl;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--gold-soft);border-radius:999px;padding:8px 16px;white-space:nowrap;font-size:.9rem}
 .rq .st{color:#F2B705;letter-spacing:1px;font-size:.8rem}
 .rq b{color:var(--gold);font-size:.82rem}
-.ptick{direction:ltr;margin:14px -20px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.pt-in{display:flex;gap:12px;width:max-content;animation:pt 45s linear infinite;padding:6px 0;will-change:transform}
-.ptick:hover .pt-in,.ptick:active .pt-in{animation-play-state:paused}
-@keyframes pt{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.ptick{direction:ltr;margin:14px -20px 0;overflow:hidden;scrollbar-width:none}
+.rtick::-webkit-scrollbar,.ptick::-webkit-scrollbar{display:none}
+.pt-in{display:flex;gap:12px;width:max-content;padding:6px 0}
 .pc{direction:rtl;position:relative;flex:none;width:132px;height:176px;border-radius:18px;overflow:hidden;cursor:pointer;border:1px solid var(--gold-soft);background:#0c0b09;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .pc img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block;transition:transform .4s}
 .pc:hover img{transform:scale(1.06)}
@@ -1704,7 +1701,7 @@ addEventListener('DOMContentLoaded',()=>setTimeout(()=>{const N={works:document.
  document.querySelectorAll('.kpi b[data-k]').forEach(b=>{const t=N[b.dataset.k]||0;if(rm){b.textContent=t;return}let st=null;const go=ts=>{st=st||ts;const k=Math.min((ts-st)/1400,1);b.textContent=Math.round(t*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)});
  document.querySelectorAll('.kpi').forEach(k=>k.onclick=()=>{const t=document.querySelector(`.hubt[data-open="${k.dataset.open}"]`);t&&t.click()});
  const rt=document.getElementById('rtIn');const mk=()=>REVIEWS.forEach(r=>{const d=document.createElement('div');d.className='rq';const st=document.createElement('span');st.className='st';st.textContent='★'.repeat(r.stars||5);
-   const tx=document.createElement('span');tx.textContent='«'+(EN()&&r.en?r.en:r.text)+'»';const nm=document.createElement('b');nm.textContent='— '+T(r.name);d.append(st,tx,nm);rt.append(d)});
+   const tx=document.createElement('span');{let s=(EN()&&r.en?r.en:r.text);if(s.length>70)s=s.slice(0,68).trim()+'…';tx.textContent='«'+s+'»'};const nm=document.createElement('b');nm.textContent='— '+T(r.name);d.append(st,tx,nm);rt.append(d)});
  if(typeof REVIEWS!=='undefined'&&REVIEWS.length){mk();mk()}else rt.parentElement.remove();
  document.querySelector('.rtick').addEventListener('click',()=>{const r=document.getElementById('reviews');r&&r.scrollIntoView({behavior:'smooth',block:'start'})});},0));
 
@@ -1730,6 +1727,21 @@ addEventListener('DOMContentLoaded',()=>setTimeout(()=>{
  b.onclick=()=>m.classList.add('on');const c=()=>m.classList.remove('on');
  m.querySelector('.tx').onclick=c;m.addEventListener('click',e=>{if(e.target===m)c()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('on'))c()});}}
+
+addEventListener('load',()=>setTimeout(()=>{
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const run=(sel,speed,rev)=>{const box=document.querySelector(sel);if(!box)return;const tr=box.firstElementChild;
+  let half=0,pos=0,paused=false,last=0,resume=0;
+  const measure=()=>{half=tr.scrollWidth/2;if(rev&&!pos)pos=half};
+  measure();addEventListener('resize',measure);
+  const pause=()=>{paused=true;clearTimeout(resume)};const play=()=>{clearTimeout(resume);resume=setTimeout(()=>paused=false,1500)};
+  box.addEventListener('touchstart',pause,{passive:true});box.addEventListener('touchend',play,{passive:true});
+  box.addEventListener('mouseenter',pause);box.addEventListener('mouseleave',()=>{paused=false});
+  const step=t=>{const dt=last?Math.min((t-last)/1000,.05):0;last=t;
+   if(!paused&&half>0&&!document.hidden){pos+=(rev?-1:1)*speed*dt;if(pos>=half)pos-=half;if(pos<0)pos+=half;box.scrollLeft=pos}
+   requestAnimationFrame(step)};requestAnimationFrame(step)};
+ run('.rtick',38,true);run('.ptick',45,false);
+},300));
 </script>
 </body>
 </html>
