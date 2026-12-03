@@ -215,7 +215,8 @@ h1,h2,h3,h4,b,strong,th{font-weight:600}
 .nwrap{overflow-x:clip}
 #nwBox.cf>.n1{transform:translateX(calc(var(--cfd)*36%)) scale(.86)!important}#nwBox.cf>.p1{transform:translateX(calc(var(--cfd)*-36%)) scale(.86)!important}
 #nwBox.cf>.n2{transform:translateX(calc(var(--cfd)*60%)) scale(.74)!important}#nwBox.cf>.p2{transform:translateX(calc(var(--cfd)*-60%)) scale(.74)!important}
-html{--cfd:1}html[dir="rtl"]{--cfd:-1}
+html{--cfd:1}html[dir="rtl"]{--cfd:1}
+.cf{touch-action:pan-y}
 .cfw{overflow-x:clip}
 .cf{overflow:visible!important}
 .cf>.cur,.cf>.on{box-shadow:0 18px 40px rgba(0,0,0,.45)}
@@ -1339,17 +1340,17 @@ SLIDES.forEach((d,i)=>{
   else{add('div','av',d.icon);if(d.big)add('span','big',d.big);add('p',null,d.text);add('b','nm',d.name);if(d.role)add('small',null,d.role);
     if(d.cta){const b=add('button','btn main','اكتب رأيك');b.type='button';b.id='revOpen'}}
   stage.append(el);
-  const dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',String(i+1));dot.onclick=()=>{go(i);restart()};dotsEl.append(dot);
+  const dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',String(i+1));dot.onclick=()=>{rvGo(i);rvRestart()};dotsEl.append(dot);
 });
 let cur=0,timer=null;
-function go(i){cur=(i+SLIDES.length)%SLIDES.length;[...stage.children].forEach((e,k)=>e.classList.toggle('on',k===cur));[...dotsEl.children].forEach((e,k)=>e.classList.toggle('on',k===cur))}
+function rvGo(i){cur=(i+SLIDES.length)%SLIDES.length;[...stage.children].forEach((e,k)=>e.classList.toggle('on',k===cur));[...dotsEl.children].forEach((e,k)=>e.classList.toggle('on',k===cur))}
 const sld=document.getElementById('sld'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function restart(){clearInterval(timer);if(!reduce)timer=setInterval(()=>go(cur+1),5500)}
-sld.querySelector('.nxt').onclick=()=>{go(cur+1);restart()};sld.querySelector('.prv').onclick=()=>{go(cur-1);restart()};
-sld.addEventListener('mouseenter',()=>clearInterval(timer));sld.addEventListener('mouseleave',restart);
+function rvRestart(){clearInterval(timer);if(!reduce)timer=setInterval(()=>rvGo(cur+1),5500)}
+sld.querySelector('.nxt').onclick=()=>{rvGo(cur+1);rvRestart()};sld.querySelector('.prv').onclick=()=>{rvGo(cur-1);rvRestart()};
+sld.addEventListener('mouseenter',()=>clearInterval(timer));sld.addEventListener('mouseleave',rvRestart);
 let tx=0;sld.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
-sld.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){const rtl=document.documentElement.dir!=='ltr';go(cur+((d>0)===rtl?1:-1));restart()}});
-go(0);restart();
+sld.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){const rtl=document.documentElement.dir!=='ltr';rvGo(cur+(d<0?1:-1));rvRestart()}});
+rvGo(0);rvRestart();
 
 // ===== رسائل الإرسال =====
 const toastEl=document.querySelector('.toast');let tT;
@@ -1463,7 +1464,7 @@ function goSec(t){if(t==='#knowMe'){document.getElementById('knowMe')?.click();r
  const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
  let x0=0,y0=0,sw=false;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY;sw=false},{passive:true});
- box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){sw=true;const rtl=document.documentElement.dir!=='ltr';go(k+((dx>0)===rtl?1:-1))}});
+ box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){sw=true;const rtl=document.documentElement.dir!=='ltr';go(k+(dx<0?1:-1))}});
  box.addEventListener('click',e=>{if(sw){e.stopPropagation();e.preventDefault();sw=false}},true);
  go(0)}
 
@@ -1491,7 +1492,7 @@ const APPS=[
  const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
  if(list.length<2)nav.style.display='none';
- let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
+ let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+(d<0?1:-1))}});
  if(!list.length)document.getElementById('apps').hidden=true;else go(0)}
 
 
@@ -1536,7 +1537,7 @@ const SHORTCUTS=[
  else SC_OK.forEach(a=>box.append(card(a)));
  const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);if(list.length<2)nav.style.display='none';
- let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
+ let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+(d<0?1:-1))}});
  go(0)}
 
 
@@ -1562,7 +1563,7 @@ const PRODUCTS=[
  else PRODUCTS.forEach(a=>box.append(card(a)));
  const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);if(list.length<2)nav.style.display='none';
- let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
+ let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+(d<0?1:-1))}});
  go(0)}
 
 
@@ -1585,7 +1586,7 @@ const TIPS=[{"ic": "📸", "c": "#007aff", "t": "لقطة شاشة بنقرتي�
   if(tp.note)c.append(el('div','tip-note','ℹ️ '+tp.note));box.append(c)});
  const list=[...box.children];const go=i=>{k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length};
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
- let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
+ let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+(d<0?1:-1))}});
  go(0)}
 
 
@@ -1642,7 +1643,7 @@ const NCAT={"sa": ["🇸🇦", "السعودية", "#16a34a"], "def": ["🛡️"
  function go(i){if(!list.length)return;k=(i+list.length)%list.length;list.forEach((e,n)=>e.classList.toggle('cur',n===k));cf(list,k,go);cnt.innerHTML='<b>'+(k+1)+'</b> / '+list.length;
   const bar=document.getElementById('nwBar');if(bar)bar.style.width=((k+1)/list.length*100)+'%'}
  nav.querySelector('.nxt').onclick=()=>go(k+1);nav.querySelector('.prv').onclick=()=>go(k-1);
- let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
+ let x0=0,y0=0;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(d)>45&&Math.abs(d)>Math.abs(dy)*1.3){const rtl=document.documentElement.dir!=='ltr';go(k+(d<0?1:-1))}});
  build('all');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){tmr=setInterval(()=>go(k+1),7000);['pointerdown','touchstart'].forEach(ev=>document.getElementById('news').addEventListener(ev,()=>clearInterval(tmr),{once:true,passive:true}))}}
 
 // ===== أدوات مجانية =====
@@ -1785,7 +1786,7 @@ function wkGo(i){if(!wkList.length)return;wk=(i+wkList.length)%wkList.length;wor
 document.querySelector('#works .wknav .nxt').onclick=()=>wkGo(wk+1);document.querySelector('#works .wknav .prv').onclick=()=>wkGo(wk-1);
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',wkBuild));
 {let x0=0,y0=0;worksEl.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
- worksEl.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){const rtl=document.documentElement.dir!=='ltr';wkGo(wk+((dx>0)===rtl?1:-1))}})}
+ worksEl.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){const rtl=document.documentElement.dir!=='ltr';wkGo(wk+(dx<0?1:-1))}})}
 wkBuild();
 
 
@@ -1804,7 +1805,7 @@ const STORIES=[["wall/st/s1.webp", "ذكاء اصطناعي"], ["wall/st/s3.webp
   const d=document.createElement('button');d.type='button';d.setAttribute('aria-label',String(i+1));d.onclick=()=>go(i);dots.append(d)});
  const go=i=>{k=(i+STORIES.length)%STORIES.length;[...stage.children].forEach((e,n)=>e.classList.toggle('on',n===k));cf([...stage.children],k,go);[...dots.children].forEach((e,n)=>e.classList.toggle('on',n===k))};
  sl.querySelector('.nxt').onclick=()=>go(k+1);sl.querySelector('.prv').onclick=()=>go(k-1);
- let x0=0;sl.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});sl.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+((d>0)===rtl?1:-1))}});
+ let x0=0;sl.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});sl.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45){const rtl=document.documentElement.dir!=='ltr';go(k+(d<0?1:-1))}});
  go(0)}
 
 // ===== خلفيات آيفون 4K =====
@@ -1819,7 +1820,7 @@ WALLS.forEach((w,i)=>{const c=document.createElement('div');c.className='wc';
   const d=document.createElement('button');d.type='button';d.setAttribute('aria-label',String(i+1));d.onclick=()=>wgo(i);wdots.append(d)});
 function wgo(i){wi=(i+WALLS.length)%WALLS.length;[...wstage.children].forEach((e,k)=>e.classList.toggle('on',k===wi));cf([...wstage.children],wi,wgo);[...wdots.children].forEach((e,k)=>e.classList.toggle('on',k===wi))}
 const wsl=document.getElementById('wsl');wsl.querySelector('.nxt').onclick=()=>wgo(wi+1);wsl.querySelector('.prv').onclick=()=>wgo(wi-1);
-function swipe(el,fn){let x0=0;el.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});el.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40){const rtl=document.documentElement.dir!=='ltr';fn((d>0)===rtl?1:-1)}})}
+function swipe(el,fn){let x0=0;el.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});el.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40){const rtl=document.documentElement.dir!=='ltr';fn(d<0?1:-1)}})}
 swipe(wsl,k=>wgo(wi+k));wgo(0);
 // العارض والحفظ
 const wv=document.getElementById('wv'),wvImg=wv.querySelector('img'),wvT=wv.querySelector('.ttl'),wvSave=wv.querySelector('.save');let vi=0,blobs={};
