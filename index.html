@@ -165,6 +165,10 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 /* thinner font */
 body{font-weight:300}
 h1,h2,h3,h4,b,strong,th{font-weight:600}
+.pc.tc{width:190px;height:150px}
+.pc.tc img{object-position:center}
+.pc.tc i{position:absolute;top:10px;right:10px;font-style:normal;font-size:.68rem;font-weight:600;color:#120e02;background:var(--gold);border-radius:999px;padding:2px 10px}
+.pc.tc span{font-size:.86rem;text-align:right;padding:30px 12px 11px}
 /* ===== releases strip ===== */
 .pc.rel{width:214px;height:132px;padding:14px 14px 12px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,var(--card),color-mix(in srgb,var(--card) 70%,#000));text-align:right}
 .pc.rel .ri{font-size:1.7rem;line-height:1}
@@ -1886,23 +1890,24 @@ addEventListener('DOMContentLoaded',()=>setTimeout(()=>{const N={works:document.
 
 addEventListener('DOMContentLoaded',()=>setTimeout(()=>{
  const R=[
-  ['📰','أخبار تتحدث يوميًا','كل يوم الصبح أخبار جديدة','جديد','news'],
-  ['🖼️','3 خلفيات جديدة','كرات الزمرد، بحر مضيء، طبقات الغروب','جديد','walls'],
-  ['🧩','الاختصارات بشكل جديد','بطاقات ملوّنة وتصفّح بالسحب','تحديث','shortcuts'],
-  ['🔗','اصنع رابطك','اكتب يوزرك ويطلع لك رابط حسابك','قسم جديد','mklink'],
-  ['✂️','إزالة الخلفية','أداة جديدة مجانية للصور','أداة جديدة','calc'],
-  ['🔐','أدوات جديدة','QR، ضغط الصور، كلمة مرور','جديد','calc'],
-  ['🧮','الأدوات المجانية بقسم مستقل','حاسبة، ضريبة، عمر، تاريخ','قسم جديد','calc'],
-  ['📲','تطبيقات جديدة','Claude و ChatGPT و Gemini و CapCut','جديد','apps'],
-  ['🎠','عرض جديد للأقسام','النوافذ خلف بعض، اسحب يمين ويسار','تحديث','apps'],
-  ['⚡','4 اختصارات جديدة','تحميل الفيديوهات، الأذكار، QR','جديد','shortcuts'],
-  ['🙋‍♂️','زر «تعرّف عليّ»','نبذة قصيرة عني','جديد','#knowMe'],
-  ['🎨','شخصيتي الجديدة','صورة محدّثة بالكامل','تحديث','#top']];
- const IMG={news:'r-news',shortcuts:'r-shortcuts',mklink:'r-mklink',calc:'r-calc',apps:'r-apps',walls:'r-walls','#knowMe':'r-know','#top':'r-me'};const box=document.getElementById('ptIn');if(!box)return;box.parentElement.setAttribute('aria-label','آخر تحديثات الموقع');
- const mk=()=>R.forEach(([ic,t,d,tag,go])=>{const c=document.createElement('div');c.className='pc rel';c.setAttribute('role','button');
-   c.innerHTML='<i class="rb"></i><em class="rd">ديسمبر 2026</em><div class="ri"></div><div><h4></h4><p></p></div>';
-   c.querySelector('.rb').textContent=tag;c.querySelector('.ri').textContent=ic;c.querySelector('h4').textContent=t;c.querySelector('p').textContent=d;
-   if(IMG[go])c.style.backgroundImage='url(wall/rel/'+IMG[go]+'.webp)';c.onclick=()=>goSec(go);box.append(c)});
+  ['wall/mq/chip.jpg','الذكاء الاصطناعي بين يديك','AI','skills'],
+  ['wall/hub/apps.jpg','تطبيقات تسهّل يومك','تطبيقات','apps'],
+  ['wall/mq/code.jpg','أدوات تشتغل من المتصفح','ويب','webapps'],
+  ['wall/hub/shortcuts.jpg','اختصارات بضغطة وحدة','اختصارات','shortcuts'],
+  ['wall/hub/tips.jpg','أسرار جوالك المخفية','آيفون','tips'],
+  ['wall/mq/net.jpg','آخر أخبار التقنية','أخبار','news'],
+  ['wall/hub/walls.jpg','خلفيات بدقة عالية','خلفيات','walls'],
+  ['wall/hub/skills.jpg','مهاراتي مع Claude','مهارات','skills'],
+  ['wall/mq/orb.jpg','أدوات مجانية ذكية','أدوات','calc'],
+  ['wall/hub/works.jpg','هويات ومواقع ومحتوى','أعمالي','works'],
+  ['wall/hub/tools.jpg','الأدوات اللي أستخدمها','أدواتي','tools'],
+  ['wall/mq/wave.jpg','اصنع رابط حسابك','روابط','mklink'],
+  ['wall/hub/products.jpg','منتجات تقنية مختارة','منتجات','products'],
+  ['wall/hub/services.jpg','اطلب خدمتك التقنية','خدمات','services']];
+ const box=document.getElementById('ptIn');if(!box)return;box.parentElement.setAttribute('aria-label','جولة في الموقع');
+ const mk=()=>R.forEach(([src,t,tag,go])=>{const c=document.createElement('div');c.className='pc tc';c.setAttribute('role','button');c.setAttribute('aria-label',t);
+   c.innerHTML='<img alt="" loading="lazy"><i></i><span></span>';c.querySelector('img').src=src;c.querySelector('i').textContent=tag;c.querySelector('span').textContent=t;
+   c.onclick=()=>goSec(go);box.append(c)});
  mk();mk();
 },0));
 
