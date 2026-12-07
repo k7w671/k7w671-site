@@ -47,6 +47,8 @@ for cat, q, n in FEEDS:
             pub = email.utils.parsedate_to_datetime(it.findtext('pubDate')).astimezone(RIYADH)
         except Exception:
             continue
+        title = re.sub(r'^(سياسي|عام|اقتصادي|رياضي|ثقافي|دولي|تقني)\s*/\s*', '', title)
+        if '|' in title or not re.search(r'[\u0600-\u06FF]', title): continue
         key = re.sub(r'\W', '', title)[:40]
         if not title or not link.startswith('https://') or key in seen: continue
         if (now - pub).total_seconds() > MAX_AGE_H * 3600: continue
