@@ -1,45 +1,109 @@
 {
- "updated": "7 ديسمبر 2026",
+ "updated": "8 ديسمبر 2026",
  "items": [
   {
-   "k": "ai",
-   "t": "\"تركت برنامج ذكاء اصطناعي ينظم حياتي، فإذا به يتصرف وكأنه وصيّ عليّ\"",
+   "k": "def",
+   "t": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه منطقة الرياض",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "7 ديسمبر 2026",
-   "src": "BBC",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wUWZwY2lQZ2M5NE5yZ1JZXzlrUndEeG40bmJVS2hYY1liQ3lHNG9nNDdCank1UXhtaTVRTUxTcXpBc2JHUC1ET3dFTUdpR0VxU2JhMUN4VFcxTVktRlHSAWNBVV95cUxNaDFRT0lRR04tc2p4N2JSeGlNT2E4UnNjckt0ckkwSTdkVE4tYVR5amFlQ0tXQkZvcXBDb29RQ05hb1otak96MjJ5VWl4a1hjeXJ0ek5wb3d0QTlleHJiaGRtMEU?oc=5"
+   "src": "صحيفة عاجل",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GQzFhSlZDRHN4ODRzTE1vV01CMURLWjNjVHdqcktWTjdBMGlQUDZJUnZJRWh5RGRQNnRvQmkwMWNyNktON2c?oc=5"
+  },
+  {
+   "k": "ent",
+   "t": "القادسية يتصدر دوري أبطال آسيا بفوز مثير على الشمال وريتيغي نجم الليلة",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "صحيفة عاجل",
+   "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uZXZJMkpFeFJYS01GdDk2ZDVLYlpXbGxudm0wREl0MUl2VE01QndndTFFNnlpcU1uNUp6OTZ0cG81TExXRnhV?oc=5"
   },
   {
    "k": "ai",
-   "t": "عودة الدولار القوي.. الذكاء الاصطناعي والفائدة تقلبان توقعات الأسواق",
+   "t": "رئيس «أنثروبيك»: لا ينبغي لواشنطن وقف تطوير الذكاء الاصطناعي من جانب واحد",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "7 ديسمبر 2026",
-   "src": "العربية",
-   "u": "https://news.google.com/rss/articles/CBMixgRBVV95cUxQZjJ1ZWdUeEZjNDEwVm5iMXNLcy1CX045WVlNV3N5Wjh1d29LOHFOMmd4WU1FYU4zNTBFeWEyYzBkWWh1QlIxTnY5eWNTN2RhREYwUk1WOU9nRGVNMF9pdFI3Z2FLMnFOUU9FR0c0TTdCODJ6VTNUbU1JekxMV1RnUjF0N0pXMFdWX2EzcWZBUmhkR0VmeXJDZHlyMFl2QmMxU1R5dWs4QmpkLWJqckQxcmtiOVRiZXBfcWFRVmppMEhJSjc3VHg2M0JaY2RRUHItZDVNanE2OW9IVmhpQ2o0ZGZ5WUg3b1VtSFltVXo2Q2lnbTZNbGZ5dG1pcnNCQ21XNXlPaFpQQ3hTSXR5MkpYekFaaVVGX29rSDlTT0lpWFo4a2NhcEYzYnd0MUVOcWNGTGR4RHV6MEFCdy1PS3JXc1RIblFfVzN1WDV5eTdXaGhCSEVWV05OUG1Da1d2MG13VE9VN3J0Z3RiS29zWjJNQUUxM2U0MUFpLVB3b2FDdWo2cGd4ZFlpdklaa1lXR0hFYlRKV21SYTFMSWRlMkxhU0dTYW5ISVFHR0cxbEQ3ZDVzSkUwbWNIbTBtdjhJNXIzazB4UkJzWkdOSldfUUY4ZTlSMG5OTW5fcGlRdThlMGVTVkNxb19BYlVGWE1mblpnT2dCSUlrTW5PRkJralZvZ3JJaEFhd243STVVRDMwVzZGdEpCblBOT0hydVVqVlQ5R3BfX3VXSjEtUE10SW1Ca1BxRHVxdFJBdng3X3VNU3ZmcTZRa3fSAcsEQVVfeXFMT1RvY1Fjc2p4a0FmbnJ5T25xRnQ3R2h6cHlvLTR0U1h0UFJwVGRPRU9HUWdhR2tITk14aEF0Nl84UTRyMV9UdTZOeWwwVjNnb3dsNXE3YmVGcHhqQ1ZxY0hPdDk3ZHlRQ2ZJbjRlMzJuYTFLN2ZYM1A0SV9UdzZNaFg0SnNYb1BaWjRYNDRMM0NJaDBGTW9jcGNPZDJoa3UtRmJneVFNVzFXQ1ZsQmpFV2Yxa2NaMWl0ckVWZ0hvMVFvSF80Zzk2X3lYdmJHal8tb2ZwRktrWUdBTHFqaGgwcll6MHJKeEFKa2F2SUZ5MnVHNkMyZ1EyamxoOUdiSF92MmVmTjJxekpXei03bHFUczQyUEhIUVZzRjJORlRYZFJIaHdvWkhyd3hfank2NmQybk9FdGJMMXg2eUhLaG1BcjdfRjJLRmc2Si0wanhXbUV3NmpXVTY2QTA5Y3VxV3Vkc19WaXlRdzJyVWg2UUZaS2lGRTZTYjVyNkhfaExxRWNJQ2Q0aGRpMDBWTjdqLXhOc29vYlc0Vk9BX1V1eUlQcmtCZW9DTVBzSGNPSTZRLXg0dGc3TlU5azNyR3FYYS1JczJoN1ZZN3ZJc25jZjJvRngtSkZBR3d1OTVsR1FFd0hmR09kSjlxZXgycms1Y3piYjkxTmc5Vkl5NVhXY1h6YlR5ZEJsbVFjVjlOYW1zWVRSMlZUcEFwZ0hoR1MxY0oyc0ZKYWpHNmQ4NVJUWjBBYTNWUHNtbnBGRHFtLXVhaFFuMEJwMlVQa1lBaDQ?oc=5"
+   "src": "الشرق الأوسط",
+   "u": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPX2lNUjVlQmU2bGl5azUyWU5QREJPU2s3TFhQN25zcTNUUW00R2l6N3ZwUVZ3aFdZWjBIYzdKR1BXQzlwRFoySFN6dTR0YUh5M0JLWXVuZjlDUVpCSkxXdTR1SmI5LS1wVmdUc1hMSzVScUd5eWs5OHBWVnJXY1hMeE1tcGhHTkoyaUFIQkVjMW1pbDNXTklPY1ZseFR6Y3QtdG82WjZRRGU4ZzdyQVU1SHY1S1lsSWh5Y0s2ZFZkZjFHaUtYWEZ6aWtHUU1OTi1iaGZITmFYeExPN1RsN05VdkI2cV9TX3dUdzZ2alNfUlZwWTc3WTgtbHQ0WUF2RnV3LW9kUDdWcUluWllnQ1FxanAzTXZ4UDk2Um1ZVHJGRTY1cHYzdGpTMFMtZERqdjBCdDdnNWpva1RneVFCdklldXFNT3k0MjBtZ2RpMnh0aVdTYXo2cmk2VlhObFFtazF2QVVJeERFRzhUXzR0UWJTU1hBaFhsZzhHOU5QaktNZ3VhNllLZjFmVUo4c2JtMXVZYWQzVUhBd0hNRGh0Wk5sRmZHT0R5enY2NUp3YzhhcXowSFYyVmtwMnBJaXBwTUJzd2ExSDRDRkhBSHpibVcwSXNqLVptUTRtUk54Qm9Yb0tUWHZCbXFpQklqcThIZ3RaMGJtdXdFaEQ3RDIwR2NSeFQ5YU9XZC1DRFdjeTdpTGhHM3lCWHRCX1J5NFkzNjdBVjNJN2dWVUJaSTFxVnRkclRJNDI1d1BmQzJ6Y3ZsVWVYY19wOW8wQ2xkN3pPNnpLSkI4MHd5N2U2b0FaTEQwNjN2dGswSWxu?oc=5"
   },
   {
    "k": "ai",
-   "t": "أسهم اليابان تتراجع مع استمرار المخاوف بشأن الذكاء الاصطناعي",
+   "t": "داريو أمودي: لن نبطئ تطوير الذكاء الاصطناعي إلا إذا التزمت الصين بذلك",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "7 ديسمبر 2026",
-   "src": "Reuters",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QM29IZXl2VU42c2o0ZWpwOTV1QnptMEpsc3ptclZiS2FhZDNpWk9JNldqN0lCZ0FGS09sQzhXTWRDQ1d4LWpSb1dsYkpSZVlHRV9vQUV5MW4tekRzbUdrbXhEYWRYOU9qSHRYdEtXOHNkSXhlSWdmLUNCWDFST0U?oc=5"
+   "src": "الجزيرة نت",
+   "u": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQa2EtYkk5X3BDdmFyWGw4ZkQ1cFZwZ1ZMX21wTnVGUV9BV0gtVTFyVjYxUFkzMWx2cVpqWG9lZGsyOU9VSjlsNnV1MEZ3Rk9JZjJycVAwWlVVVy14aTVOVjJfMmtfMFlydGdIcE9KLWlRQ3BIOFZUdUxldU9NZzZsWFhvcExMMmp5dWZQeXBabUlsVWRGSmQ5dkNFN3dmOC1PTXA1aEhIdzJkUjY5OVBieElvT2pTU1p0QkFGSnVQUmlpdWk3NVIwUHhjbUc2MS1fcHlJV210Y2pHS0R3U091YnNpWDJDNzRrejN5Y2p0V2ZCalcxZjR5a0R0V0UyOXZqUXhHV2VvcUhKc3A2UFdPOEpKSG5jTGV5bXhsMG9BT3ZoWjVzSWQ2MTNZaGxITmFwbHc?oc=5"
   },
   {
    "k": "ai",
-   "t": "قيود الرقائق قد تعزز تفوق أمريكا على الصين في الذكاء الاصطناعي",
+   "t": "\"غولدمان ساكس\": السعودية ضمن الدول القادرة على إعادة تشكيل اقتصاد الذكاء الاصطناعي",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "7 ديسمبر 2026",
-   "src": "الاقتصادية",
-   "u": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOU0ppX1luZ1Nyd19uZlZQVmxYZXRmbWFRa2lORldYb0VMRDZDZ0hOeExQelFXOG5HT2JLMVgtX1ptVERhYTMzQ2NyNENMMU1VbmJlNk5qeXktcHNSRDBfcjgyN1ZlZllRcTBLNU83QTF2TFh6c2JtMEVjOXg3TVhTbUZqZEt5bUZYUXRZR05kN2NMd1pfUHJrTHVRSWRxT09jSUZhM2ZjRi1MbFo4enN1RElIQ0lkUTk1SnlhUkhLR1o2blpJYmx1ajlpLWRJeUNrc1podFRGak1yN1NvVXlwRkQxMXR4dUlZNi1VUEhEQ3I2c1V2OEJac1BEX3R6ZDJLakJFNFZkMWN0OXVvYkNEUTdtbHlwNkpVdlVZSGRodlNHWEdudHM5SHk0YmJmdy1tMGhUcmJrdjZmZHBUUVNnZm96MzRKYlRLczRSckJ4aUIwSDhIamhFUzBWYlBpSE55TW9XY1pSTXUtMWRlRi1KR0NFYlhzOTM2UUhkUGNUbUpPX2R2OUZBWjZKd3RWODNlZGczRkI4dUJqWEdzdmRqemRfTnZRYnpMeXQ1WkJ1a25VQ2FzM2FJbWpqQXpJSmN4dXFZM0NGVGwyUnQ3TjFXQlNKNEx6Nlpkd1hXTFNYM3JTY1JZaWZQMlI2MjVtUjI4NUxOaGU0WExJczB0cUZiU2QtX3V6OFkwa1Bha2hTWnRINUFWMHJiTFd4X0FBUWxFb05SWGUxd2xUaG9ZS0l1bFp4YkpENHJDdGVlODlxQTRIdnlIUTh5Vg?oc=5"
+   "src": "الشرق بلومبرغ",
+   "u": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOYlB6MFVvdzdTc1pWNUhDV0pFWmVDZ0pCNjMyLUppQnlDdUJTMUZ5NFRCMXJNR1g1MGJTdDBiUTJkV3VTSmNkZUVMLXJYWE9scFVnRVUtNXBLRHN3TUo0aDYwaFA5T01DcmstOGhZb1dpMHdWVmNQODNfQ3UyZi1OWjFuMWVBeHN6QVRaTVdFbzd1VjUxM25iUjBRZE1HUEN1S3dad0ViSWM4OGxEUHE2S0IxQ0RPQ3hIcHdkTVJOaG8tQVJHWHRCVFByaFRfeDNjd3l2ZWMyekRNQ2QtbkQyUjJ0NlpfbzFfRkVzSXd0QjJZVTl6anU5OWViVHgxQ24tWWpjR0E3bVA2VTI3TnhwLWIwTUdhZGd0RDVEcU9GWjRmQnNoOFJCSG0tRWdNSHE2UnlXWUsxTE4wcS12U3VzUVY1dmVyZE1WMjNHeUZxelRPT3BBYW5VeVRBOXV1TjRwYWpveWJ3MkZ4aFVyNnlEcFd2Vm5kbVRSczFrM2dYNUdiN05TNFVUaDZxUzE0TzFxR2dnZnJ5WkVMVHZhZWxuWU9hN0pDN2dmMWNyOHlpVUYwZkp1bFlXaF9UczZUV0Z1UW0wYzVZRGpmR2xDb3dqUWY5RQ?oc=5"
   },
   {
    "k": "sa",
-   "t": "خادم الحرمين الشريفين يرأس جلسة مجلس الوزراء في الرياض",
+   "t": "مركز الملك سلمان للإغاثة يختتم مشروع \"نبض السعودية\" الطبي التطوعي لجراحة القلب في مدينة جاكرتا بإندونيسيا",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "7 ديسمبر 2026",
    "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yVjZLZ3FYRVhRanNLMVhwa1BhMlB6MHhQM1Q1TGJhcm9yTkZ5bTJUb0FBcEJfZWFRLUF4d2lHTkNLeEhCU0hHNjBn?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qb1dPRlZQalFneU1kdDJPYmZYSGc0UC1yalhLMXNiQnRTS2psM2tpRlA3N3h0aUZlVzJWZGtpQVo?oc=5"
+  },
+  {
+   "k": "tech",
+   "t": "ميزة جديدة فى Grok على آيفون لقراءة بياناتك الصحية.. كيف تعمل وتقف؟",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "اليوم السابع",
+   "u": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOd1F1N1IxbFlxZDZhc21HS0FkUDRseFlNaDlpN2gxVHVSSVkwNUQ1Tm1oX0szZkpCMGdUd2xQRWRjR25JRWowMWlIWWZHaEY3N1JaUjlMUXlwbGdXM3VMQ1BOX3Q3N3BIc0dVSHAwRFRLdDJsN255MlZ5NGlyODctNGRhTjJnc00wajVzeFJhZFg0U3B2WU1UOFdfajhtdE1ydGRFZkxIRzl6V19yd2dZM0NsY05sSzh3V280ZlYzQXcwRzE4MmF4OWVmdjR4WEtCdnR1eXZjWDZpMnZQczJkb09hdzlTTkJYNjg1NDdINnp4QUt2UXBWUFZYVjNpU3NjWWdWaXQ1dUtTZXRKeG9kekR2eWlHSVVnc2FucUZsVlNvbXZqYWJzM01jQTc5RVFiUUlaNVlISEt5UTg1dC05aG45a2tmc3dwOUYzeElzc3dQNWJnbWtJR2YteGxqczExbkthcGVFbjZUUHhfTHR6aUpaU1pKOVNYckp4MlgzUjJGa1RIRnFRc0I0UWhuZVVyajhLa01HWGhYYVhZLW44ckpxWml0ZmNicWFHOEpSajVDc1nSAa4DQVVfeXFMUGF3OHkzcjdyZVcyWXdJemY0clIxSWRocjQ1ZmwtYXhIVE9Pc3FScVU5TldlQkxPSmxuakw4V3VLNDNiZjN0aC1KTnBXYl8yMU5pOG9RcVhxWVlRVFhWQk84cWVJdU5kcWttbzlaWmNma2YwLTNYamI4ZHMxYjhwR2JZUVdGanpiUXZ6TGVWZDVISFE1SC1HLXU3MjZCa3gxcWxuWU5rbjZpVm9RdDg4Q1lST3pKMVpnYXJiX2R3T2tmdlF2REFpVmgyaGI0WlhpS2VkSVNLQlpvYXdqanNMNTZYQ09GZEpxTFRTN3JQRWdBSDBpNThzbnUtMDY2SGlSQ0RxdENCdFZrRnFLd09qV1ZVcG01d2dQV2dURjU4SHlnc0VRc0tmbDd5UkFpYm1Id0xuVjhoWlk2UzFEdE5VTldBNmlJUjRpWnB1MFVhLXROYkJ6Y2pMTnBRdURWRGdoeFZFR3BzTVBGQzRHSTdpclpyUjN0OHFfZmFHeW0zeU1HbGgzWV9FbHNLRnY4YS02cTJ1aWh6bjlPdkZtZG8waktXUVBoNmRteUVaSGpXQQ?oc=5"
+  },
+  {
+   "k": "ent",
+   "t": "أبها والخلود يتعادلان إيجابيًا في دوري روشن السعودي",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "جريدة الرياض",
+   "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1TnFKY2dUaFBJcl9OY1RZcVc0NmQtRVE4SlplOTk1MklqbkcxNjBjRmZwOEFSWGNBc2Yzc3RpLXdrSklmYVBv?oc=5"
+  },
+  {
+   "k": "ai",
+   "t": "الدوحة تدشن ميثاقاً أخلاقياً لاستخدام الذكاء الاصطناعي",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "العربية",
+   "u": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxPNUQ0eGVkS3E3QTVKSmhuWVpXbUlPUy1tRnJEVzV5ZnlVeDc2cWNHTmFtbU9LcS00NUlHUXphZEZDdnpsMXNMTVE3YmJtSDVWcDBOdmFBRDUzcVdGeVZnVmNUMzVQQzN1cXh0b2Nnc1RDOC1vM0JVZ2w5LXU3dnUxbEZTVDZxYVo2VkxiMklYRm9WclVDTGJaSE55d01ubmp1VVhEUG1hVm5rYlVZNUhjbHNWb2NTcEExQVc0emJ5a0Z2bnA1ckJIZHVlNWFreVRGSXdSRmpFeE52QWpIVllrVWlMY2w3elh2NjlHel81Vmk3WHFzd3lVQ0dNTkVfTmpFWXgzUmw1Nk53TWRTSUlsb05LSXZlQ3pDeXpjY0dlMF9NU0R0cUlaVFlGa0lPdE1IekhBT2NObDV3T094MFlwNFlFU0Rnanl4QWNTZGtROWUwMFd1U1A1RVZtVHhzaWV3NWI5ZEM1R3lFVWlrZVRzN2dWa2hieHFLSVZxdTZ6OFhPelY1OEw4NWhTZzJLNGpSNnh5NVB2ZUJQdHFfYTNRN19fdURJZ2hDWDNCbzM5QTBVRmdPTmZLcEtLREpxSkdLYlJTMXVkR0dWemFaUFFEWHZKdWJsNHJDTGt2RVZVeTBHY3pqbUJKQUhnY1doZ1R3OW5tMXFRNHJsQ09Cd1cyN3BOX1pRMHFheEVNLUJXSmtsdS1ld21RQllseVhVSFhySldoa2hsTVllT25EVEFsdkJJMjJvWWRHdHNlUDdoZnh0VXdDaU5LRWoxdzViR3RSSFBJT1dROUc5Q3Vw0gHiBEFVX3lxTE9udWRRSF9EUW1DbjFRU1N6bDlnR3ZlT1VNM3h5UU1SdnlzdVRVZzgtSE5tQVBheDVkQ2lLaGpDdll6OGZzTUNtaFZtajNBdjJpQ2FhQVZ5akZDRU42WVpyd1FVZzJwOVh5UzhHZ3luNkNDWEo3MTR3dnZjR0g4V3Y1LTZTQ280TFZ4X0kwUTR3dHpCM2tidnM0Z2JlVlVsdF90TmgxeGw2WTYtblNkc055cFdlb2RGNnI0dmU1ZXdIdWFiV0NMUEtRRUk3LWtMbGs3aC12RlUwSkhLaUE3aUtScU5WRXFWZXlhN29YbUFxU05hUHZPTUNEck5QazdHY3kwNWNjY1FhX3owcGNrN0NTSTluanZ5Z0pHV1hoZWtjZkkzUDZvR3VlOTFCR2NPNWtYdlBEQUFLc2Z3WEtoRVVYU1NocFY5bDFrTXV4U3hqMHJQVnFVdU5lWmlKR3lPelpXemFPMWVkaDlpSmdxU0d1VjQzSmJ0cF9yVXprUnZORl8wekhkcDBfSWFWdTlnc1RiVmR2VzhwdFZZcGVwelhzcTJEd2h5MWw2M0JEcGRMdlVOY1ZWLVJac1IyZ2ZXbjdGSXhVRmRMa1hHRmR1bVRTUlJHM1FEek4xQ2s5NXV6LVFFTGJOOUdPZHRrbzRRb3dmNjhrQ0x4cEhMQl9pWU9Hd0hCdnVQcXBSa0JLdEt1YXRNZVVnWHNTR1AyNDQ4clFDbVIyUnZWT0I2UUZTcVk4MzRRdVB4WXdBT1RCZWxIOWlabUZ2WXEzQXdiam10QnVMYW9aTWJEYWRwd2NMVWJjU2c?oc=5"
+  },
+  {
+   "k": "tech",
+   "t": "3 طرق مبتكرة لتخصيص شاشة قفل آيفون في iOS 27",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "العربية",
+   "u": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNZjI5ZHpQMzh1cXRQdXNjMzIwRy1zOGZuLWd6cTdySEhXaWpSY0dWOWpQYVIyRmpLcTJjNmVNQ0pHLUtTTy1sZS1TS2Q2S3ItdnFGWDMwWlZwci1fd0ljdUxYTTR1R2ZOWWpyb1Y0VV9rdzZBQWZiQWd2SVBzeTdyZEdNM0lyM2dsZHNkSFdiaEFmVFl6WjNUbnlsbXlTSXZtalNWZ3dqRzA3WkdEUnJ3XzRzNDM2d25RMlExclZQTmJKUUhDeWthR1NDNVZtNFh6ZjJ5TnFjV2FPRUxBRmVaT21PcEsyczZveTdLdkVXMTE0NTRDMzVOV09uRXZ4WlZiRW9tdmdZbkZhc3J2RGFCY2Z5bmJ0dnZLdjlHZU02d216UFA3ZEtiVks2NzdjdV84N2JSMDZ0a3NucUxwQjQ1VWdVcVIxTkJ5cHNpcTRsM3NSOG1ob0VEV056QzJweGczWXFoLdIB5AJBVV95cUxNZjI5ZHpQMzh1cXRQdXNjMzIwRy1zOGZuLWd6cTdySEhXaWpSY0dWOWpQYVIyRmpLcTJjNmVNQ0pHLUtTTy1sZS1TS2Q2S3ItdnFGWDMwWlZwci1fd0ljdUxYTTR1R2ZOWWpyb1Y0VV9rdzZBQWZiQWd2SVBzeTdyZEdNM0lyM2dsZHNkSFdiaEFmVFl6WjNUbnlsbXlTSXZtalNWZ3dqRzA3WkdEUnJ3XzRzNDM2d25RMlExclZQTmJKUUhDeWthR1NDNVZtNFh6ZjJ5TnFjV2FPRUxBRmVaT21PcEsyczZveTdLdkVXMTE0NTRDMzVOV09uRXZ4WlZiRW9tdmdZbkZhc3J2RGFCY2Z5bmJ0dnZLdjlHZU02d216UFA3ZEtiVks2NzdjdV84N2JSMDZ0a3NucUxwQjQ1VWdVcVIxTkJ5cHNpcTRsM3NSOG1ob0VEV056QzJweGczWXFoLQ?oc=5"
+  },
+  {
+   "k": "sa",
+   "t": "علوم وتقنيات / وكالة الفضاء السعودية تعلن فوز فريق فلكسات من جامعة الملك فهد للبترول والمعادن في النسخة الثانية من مبادرة \"ساري\"",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0weS1teVRZOVVDY2x2R2loOXRpX3pjQkEtbTR3OVpqUnlmNUxwSjdmcWE4R3dnbWg3QnRuelV3YzBDcVBRZkE?oc=5"
+  },
+  {
+   "k": "tech",
+   "t": "تقنية جديدة قد تتيح علاج سرطان الثدي المبكر دون جراحة",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "الشرق الأوسط",
+   "u": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5"
+  },
+  {
+   "k": "sa",
+   "t": "أرقام قياسية وإنجازات فردية تبرز في ختام الجولة الـ14 من الدوري السعودي للمحترفين",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "7 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ObUtNYTZ4dXZCU2xVcVdOaU55VnVPSTI0Y1lIOFpQVlFteGVBdlRzbTlIbnZkRk8zN2swWUg2aXA?oc=5"
   },
   {
    "k": "sa",
@@ -48,70 +112,6 @@
    "dt": "7 ديسمبر 2026",
    "src": "وكالة الأنباء السعودية",
    "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OaUdSUWlVeFZ1WElVQXNuZmF2c3ZiUUhOY3VXSWlmRVllc3RMMHRuNTNJNThmSE1vb0xwMUlyNDBnc0huenc?oc=5"
-  },
-  {
-   "k": "sa",
-   "t": "سمو وزير الدفاع يتلقى اتصالًا هاتفيًا من وزير الدفاع العراقي",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "6 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qbzU5R2VUVE52WGYzREZxX0lkR25kbHdyWC1wY1ppcmZVZnJYdm9ZLWY1ejV4dWF5NmZyVzh0Nk0wMEN1ZkE?oc=5"
-  },
-  {
-   "k": "tech",
-   "t": "تقنية جديدة قد تتيح علاج سرطان الثدي المبكر دون جراحة",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "6 ديسمبر 2026",
-   "src": "الشرق الأوسط",
-   "u": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5"
-  },
-  {
-   "k": "def",
-   "t": "التحالف: اعتراض وتدمير طائرة مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "6 ديسمبر 2026",
-   "src": "صحيفة عاجل",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YTVE5YklUOHk2V01zZVdNMjltZHVtMTQxSzllNmxqOU5MNWowSUt3cTlNNTdYR3FlcTRYdnUxYVd1dS1OaXc?oc=5"
-  },
-  {
-   "k": "tech",
-   "t": "تقنية جديدة تُضاعف كفاءة بطاريات الليثيوم-كبريت وتخفض تكلفتها إلى النصف",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "6 ديسمبر 2026",
-   "src": "سولارابيك",
-   "u": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPenNxd014NDNjN0NDc3pzdWZ3S2hITGxtNnBDUFFWbm5KODVzR2xiR01Xc2k4OXNfaWtCTDFZWmp4U0hVbnQxYkhLOEdXWlJHTzhpRHBTSHMzV2tSWTFkbWNoZEdvMF9tUUY1TDJyTFlHUFNYWjU4akdNNWRSNk5vV2l1QVNVSlFMSWJFa2FydEFONVlDMzhCQ1AxT09YaC1fSUt3aEI5Rm5kUDh3empWd2dYMjRmbmJHSFlCUmdtRFU0QW9oTVpneFZUaGtfYXM4T0NxSXpNSjYxcVNFUnRzdjBvVXNXOE0xWTExT0ExSFpGdUptcTFMY05lZHc0NWcyRWg3UW1qV21CbkdUNUM1dUpLM0dIUWJhRTJfWld6OGtrWWpMSklZd3Y1aXNoUGJLR2UyRE9kcHk2cWNVUnA2MThwOWRMV2RCVWY3dHo2QUlPbDlnTE53ZUI3QUt4RHF3Q2dzanJZR2FuNEY0eV85bWdqVXV3Q213RFU4X0RyZ0ZnMWJDOXlRN04wOEFvbWo5WVRKS2dSTWtoQUZnaWQ0TENKcnV4QnJMSlZjd2RyTGtMM0gyRHp6NGlBWnBwa0Fkam41SDhKMG9SNjN1YVRteFk5am9BMWZpdWhZVHlDcW9mWWdMVGlwLQ?oc=5"
-  },
-  {
-   "k": "sa",
-   "t": "الهيئة السعودية للمياه تطلق خدمة \"مضمون\" لحماية المستفيدين من مخاطر مصادر المياه غير الموثوقة",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "6 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wQzRuZ0Q2Q1NqRnU1YmNCSDA2SG5rWno0NlV2MmtwbkFLRG1PXzRrRUdhZ05MY3Q5VVNwNGY0ZldneGlQZWc?oc=5"
-  },
-  {
-   "k": "ent",
-   "t": "الهلال يعزز صدارة دوري روشن والنصر يلاحقه.. والحزم يكتسح الرياض بسداسية في ختام الجولة 14",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "6 ديسمبر 2026",
-   "src": "صحيفة أحوال الإلكترونية",
-   "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rTVN3VkktS1NiM21vT3V6MVN2UklkT0xNbnBkZkhXTW5LUHBXS2dsVWlsOXVCd3ZOcW5YUGhhdnVnU1BiY2hF?oc=5"
-  },
-  {
-   "k": "ent",
-   "t": "هاتريك بولولو يقود الحزم لاكتساح الرياض",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "5 ديسمبر 2026",
-   "src": "www.spl.com.sa",
-   "u": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQanMtcUFsbHJ3d3Y5RDhHN212b1NPVG53MHZ5M3BYN3lob0I1d1pFSU5HYi1VakR5SUpUbnZObEQtVGdlaFNxaTU3UUh3Mlk3d0toUkJNeHN6bF9ncW9uMXE5QWNtaDNOaFZSNjlWR29oMHRCcmRaeldxTmVLMzB0b3R0OF94eDRMb2xYci1hN0VnZ21NVkZnbHI5QnpuM2Npc21hazhLZXpueDFUOXMtN0xLRFRNendmelp0VXU4LWh5RlBaX1VGd1hGYk1EYm41ZUtIanBKS3pXQ3BmTzVfSDk1UnFtRXlUS202ZGZfb1hDbVhjNi1lRk92UmFVVW1rV3FsX2pkb1ZzbzFJalJrdmtUcWpvTEtpZFZidlJIa1V1WDZ2WkxKZ1hUYU95VTkzUEFiVVBNNlREN2hKUHl1azVSZnE2cnc1dWZhcmJZZU8xQkQ4YlNscVFLSy0?oc=5"
-  },
-  {
-   "k": "tech",
-   "t": "هل تودّع ألعاب الفيديو أذرع التحكم؟ تقنية جديدة تتيح اللعب بالأفكار في أقل من ساعة",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "5 ديسمبر 2026",
-   "src": "العربية",
-   "u": "https://news.google.com/rss/articles/CBMilgVBVV95cUxPRVVvZHBsZjdVQndGUEl2eWJlUUJkTW5RY0JpdWxpbkliLXFUbHUtd2s4WUZwWVdkeW9CMnRsOEhFYXpEc3REOHdWTFVGQ2Qyb2ZYM0s5YnZ2T1RvdWpNVUg1M25LTGNRU1A2VEtfSjNpTzVFUTZLcDJGeElKVlNqb1dBV3N0NjFLTWpGQU04ZERGZExSWlc1dmdfV1dvV283RlYxTkp2NDM1OFc3TFJ4bkNtRnQ3ZTdlel9Fb2d1c3E2RldVbUVYTmlEanNPdk10dWc3Rm13ZE5QUmRjYkEyNnpJTDlOajlqdkJHTVBVRFJtdHdjWk8tQmMyUmh4S3VkZnE1VUF3QkxUV2hVUEFmVmJrMHViRURJc3QzRGRHQzdIdjdMcnRZYkhEb25Nc1p3eHVYWU12a0FhMktCY0J0UlVSM1hPZzJDSmZPZlBCaTI5VlVvVVNIZVhLZG95QkdXSWVlblNweTJiNEx2Y05yOS0wRDRwcEdZckQxSk50bnRZajNSVWdlck03Sm03MXB2NWVtSUdnNFJWNC1yaW5CWVRrODU0WHR2WXVDbUJHMnBkRGdLZm5iMkE4TlpETG9wYnFhVDJINHlNeFRwS3FvSlo4NG1WSm1HNkRJYWM2ZzFnR2VZdHl0RFpUeDM0NnFKTHVVb1RWbi1uX0RubWlyVGtVcjR4S0JBTkptcnNMemFVM1MyY3d2VlRiektRbnotTEVIOWs0UVRkMWlJZmVpQy1XU3R5eEhiN1pXb19SNEFpWS0yQUdYVVlkTkhNNjF3Y0p3LWItWlB5LUhPLUtSQmdid21wUE5XZGpPY0lMd1lYOWZyOVlCZ1dNd0VrVnZDVUVkaFVTTUlDNWJGcnVkNjFHVl9HZ9IBlgVBVV95cUxPRVVvZHBsZjdVQndGUEl2eWJlUUJkTW5RY0JpdWxpbkliLXFUbHUtd2s4WUZwWVdkeW9CMnRsOEhFYXpEc3REOHdWTFVGQ2Qyb2ZYM0s5YnZ2T1RvdWpNVUg1M25LTGNRU1A2VEtfSjNpTzVFUTZLcDJGeElKVlNqb1dBV3N0NjFLTWpGQU04ZERGZExSWlc1dmdfV1dvV283RlYxTkp2NDM1OFc3TFJ4bkNtRnQ3ZTdlel9Fb2d1c3E2RldVbUVYTmlEanNPdk10dWc3Rm13ZE5QUmRjYkEyNnpJTDlOajlqdkJHTVBVRFJtdHdjWk8tQmMyUmh4S3VkZnE1VUF3QkxUV2hVUEFmVmJrMHViRURJc3QzRGRHQzdIdjdMcnRZYkhEb25Nc1p3eHVYWU12a0FhMktCY0J0UlVSM1hPZzJDSmZPZlBCaTI5VlVvVVNIZVhLZG95QkdXSWVlblNweTJiNEx2Y05yOS0wRDRwcEdZckQxSk50bnRZajNSVWdlck03Sm03MXB2NWVtSUdnNFJWNC1yaW5CWVRrODU0WHR2WXVDbUJHMnBkRGdLZm5iMkE4TlpETG9wYnFhVDJINHlNeFRwS3FvSlo4NG1WSm1HNkRJYWM2ZzFnR2VZdHl0RFpUeDM0NnFKTHVVb1RWbi1uX0RubWlyVGtVcjR4S0JBTkptcnNMemFVM1MyY3d2VlRiektRbnotTEVIOWs0UVRkMWlJZmVpQy1XU3R5eEhiN1pXb19SNEFpWS0yQUdYVVlkTkhNNjF3Y0p3LWItWlB5LUhPLUtSQmdid21wUE5XZGpPY0lMd1lYOWZyOVlCZ1dNd0VrVnZDVUVkaFVTTUlDNWJGcnVkNjFHVl9HZw?oc=5"
   }
  ]
 }
