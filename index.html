@@ -793,10 +793,11 @@ html body button.sideArr,html body .arr,html body .wknav .prv,html body .wknav .
 .head.hm{display:flex;align-items:flex-end;justify-content:center;gap:4px;text-align:right;max-width:640px;margin-inline:auto}
 .head.hm .ht{flex:1;min-width:0}
 .head.hm .ht p{font-size:.92rem}
-.masc{height:150px;width:auto;flex:none;margin-bottom:-6px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35));-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent);transform-origin:50% 100%;animation:mBob 4.5s ease-in-out 1.2s infinite;pointer-events:none;user-select:none}
+.masc{height:150px;width:auto;flex:none;margin-bottom:-6px;transform-origin:50% 100%;animation:mBob 4.5s ease-in-out 1.2s infinite;pointer-events:none;user-select:none}
 .reveal.in .masc{animation:mIn .8s cubic-bezier(.2,.8,.2,1) both,mBob 4.5s ease-in-out 1.2s infinite}
 @keyframes mIn{from{opacity:0;transform:translateY(24px) scale(.92)}to{opacity:1;transform:none}}
 @keyframes mBob{50%{transform:translateY(-4px)}}
+[data-theme="light"] .masc{filter:none!important}
 footer .masc.fm{display:block;height:130px;margin:0 auto 4px}
 footer .thx{color:var(--gold);font-weight:600;margin-bottom:10px}
 @media (prefers-reduced-motion:reduce){.masc,.reveal.in .masc{animation:none}}
