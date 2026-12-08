@@ -286,7 +286,7 @@ html{--cfd:1}html[dir="rtl"]{--cfd:1}
 .rtick{direction:ltr;margin:16px -20px 0;overflow:hidden;scrollbar-width:none}
 .rt-in{display:flex;gap:12px;width:max-content;padding:6px 0}
 .rq{direction:rtl;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--gold-soft);border-radius:999px;padding:8px 16px;white-space:nowrap;font-size:.9rem}
-.rq .st{color:#F2B705;letter-spacing:1px;font-size:.8rem}
+.rq .st{color:#F2B705;font-size:1.1rem;line-height:1;font-family:Georgia,serif}
 .rq b{color:var(--gold);font-size:.82rem}
 .ptick{direction:ltr;margin:14px -20px 0;overflow:hidden;scrollbar-width:none}
 .rtick::-webkit-scrollbar,.ptick::-webkit-scrollbar{display:none}
@@ -851,7 +851,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
         <button type="button" class="kpi" data-open="shortcuts"><b data-k="sc">0</b><span>اختصار جاهز</span></button>
         <button type="button" class="kpi" data-open="calc"><b data-k="tools">0</b><span>أداة مجانية</span></button>
       </div>
-      <div class="rtick" aria-label="آراء العملاء"><div class="rt-in" id="rtIn"></div></div>
+      <div class="rtick" aria-label="حكم وأمثال"><div class="rt-in" id="rtIn"></div></div>
       <div class="ptick" aria-label="جولة سريعة"><div class="pt-in" id="ptIn"></div></div></div>
     </div>
   </div>
@@ -1339,6 +1339,22 @@ const wc=document.querySelectorAll('.work').length,ws=document.querySelector('.s
 
 
 // ===== آراء العملاء: أضف الآراء الحقيقية هنا =====
+const QUOTES=[
+  {t:"على قدر أهل العزم تأتي العزائم",by:"المتنبي",en:"Resolve comes in the measure of the resolute"},
+  {t:"وقل ربِّ زدني علمًا",by:"القرآن الكريم",en:"And say: My Lord, increase me in knowledge"},
+  {t:"وما نيل المطالب بالتمنّي، ولكن تؤخذ الدنيا غلابا",by:"أحمد شوقي",en:"Goals aren't won by wishing, but by striving"},
+  {t:"من جدّ وجد، ومن زرع حصد",by:"مثل عربي",en:"Who strives, finds; who sows, reaps"},
+  {t:"الكلمة الطيبة صدقة",by:"حديث شريف",en:"A kind word is charity"},
+  {t:"ومن يتهيّب صعود الجبال، يعش أبد الدهر بين الحُفر",by:"أبو القاسم الشابي",en:"Who fears to climb mountains lives forever among the pits"},
+  {t:"قيمة كل امرئ ما يُحسنه",by:"علي بن أبي طالب",en:"Each person's worth is what they do well"},
+  {t:"الوقت كالسيف، إن لم تقطعه قطعك",by:"مثل عربي",en:"Time is a sword: cut it, or it cuts you"},
+  {t:"إنما الأمم الأخلاق ما بقيت، فإن هُمُ ذهبت أخلاقهم ذهبوا",by:"أحمد شوقي",en:"Nations live as long as their morals do"},
+  {t:"خير الكلام ما قلّ ودلّ",by:"مثل عربي",en:"The best words are few and meaningful"},
+  {t:"إذا غامرت في شرفٍ مروم، فلا تقنع بما دون النجوم",by:"المتنبي",en:"If you chase glory, settle for nothing below the stars"},
+  {t:"الصبر مفتاح الفرج",by:"مثل عربي",en:"Patience is the key to relief"},
+  {t:"العلم في الصغر كالنقش على الحجر",by:"مثل عربي",en:"Learning when young is like carving in stone"},
+  {t:"ليس الفتى من يقول كان أبي، إن الفتى من يقول ها أنا ذا",by:"حكمة عربية",en:"A true man says 'here I am', not 'my father was'"},
+];
 const REVIEWS=[
   // {name:"اسم العميل", role:"مشروعه", stars:5, text:"رأيه", en:"English version (optional)"}
   {name:"فهد", role:"شعار متجر", stars:5, text:"تعامل مميز وراقي", en:"Outstanding, classy service"},
@@ -1908,10 +1924,9 @@ addEventListener('DOMContentLoaded',()=>setTimeout(()=>{const N={works:document.
  const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
  document.querySelectorAll('.kpi b[data-k]').forEach(b=>{const t=N[b.dataset.k]||0;if(rm){b.textContent=t;return}let st=null;const go=ts=>{st=st||ts;const k=Math.min((ts-st)/1400,1);b.textContent=Math.round(t*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)});
  document.querySelectorAll('.kpi').forEach(k=>k.onclick=()=>goSec(k.dataset.open));
- const rt=document.getElementById('rtIn');const mk=()=>REVIEWS.forEach(r=>{const d=document.createElement('div');d.className='rq';const st=document.createElement('span');st.className='st';st.textContent='★'.repeat(r.stars||5);
-   const tx=document.createElement('span');{let s=(EN()&&r.en?r.en:r.text);if(s.length>70)s=s.slice(0,68).trim()+'…';tx.textContent='«'+s+'»'};const nm=document.createElement('b');nm.textContent='— '+T(r.name);d.append(st,tx,nm);rt.append(d)});
- if(typeof REVIEWS!=='undefined'&&REVIEWS.length){mk();mk()}else rt.parentElement.remove();
- document.querySelector('.rtick').addEventListener('click',()=>{const r=document.getElementById('reviews');r&&r.scrollIntoView({behavior:'smooth',block:'start'})});},0));
+ const rt=document.getElementById('rtIn');const mk=()=>QUOTES.forEach(r=>{const d=document.createElement('div');d.className='rq';const st=document.createElement('span');st.className='st';st.textContent='❝';
+   const tx=document.createElement('span');tx.textContent=(EN()?r.en:r.t);const nm=document.createElement('b');nm.textContent='— '+(EN()?({'المتنبي':'Al-Mutanabbi','القرآن الكريم':'The Holy Quran','أحمد شوقي':'Ahmed Shawqi','مثل عربي':'Arabic proverb','حديث شريف':'Prophetic hadith','أبو القاسم الشابي':'Abu al-Qasim al-Shabbi','علي بن أبي طالب':'Ali ibn Abi Talib','حكمة عربية':'Arabic wisdom'}[r.by]||r.by):r.by);d.append(st,tx,nm);rt.append(d)});
+ mk();mk();},0));
 
 addEventListener('DOMContentLoaded',()=>setTimeout(()=>{
  const R=[
