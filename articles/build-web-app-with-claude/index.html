@@ -1,0 +1,89 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كيف تسوي تطبيق ويب بدون برمجة باستخدام Claude | تركي بن عبدالله</title><meta name="description" content="تجربتي في بناء تطبيقات ويب كاملة بدون ما أكتب كود، باستخدام Claude: من الفكرة إلى رابط تشاركه مع الناس، مع نصائح عشان تطلع النتيجة أحسن."><link rel="canonical" href="https://k7w671.co/articles/build-web-app-with-claude/">
+<meta property="og:type" content="article"><meta property="og:title" content="كيف تسوي تطبيق ويب بدون برمجة باستخدام Claude | تركي بن عبدالله"><meta property="og:description" content="تجربتي في بناء تطبيقات ويب كاملة بدون ما أكتب كود، باستخدام Claude: من الفكرة إلى رابط تشاركه مع الناس، مع نصائح عشان تطلع النتيجة أحسن."><meta property="og:url" content="https://k7w671.co/articles/build-web-app-with-claude/"><meta property="og:image" content="https://k7w671.co/wall/icon-512.png"><meta property="og:locale" content="ar_SA">
+<meta name="theme-color" content="#070605"><link rel="icon" href="/wall/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&family=Readex+Pro:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070605;--card:#100d08;--ink:#f3eee4;--muted:#a9a091;--gold:#F2B705;--line:rgba(242,183,5,.22);--soft:rgba(242,183,5,.08);color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#faf6ee;--card:#fff;--ink:#1d1a14;--muted:#6b6254;--gold:#9a6d00;--line:rgba(176,125,0,.25);--soft:rgba(176,125,0,.07);color-scheme:light}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.95 Tajawal,'Readex Pro',system-ui,sans-serif}
+a{color:var(--gold)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:760px;margin:auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand img{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold)}
+.top nav a{text-decoration:none;font-size:.92rem;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+main{max-width:760px;margin:auto;padding:22px 16px 40px}
+.crumb{font-size:.85rem;color:var(--muted)}.crumb a{color:var(--muted);text-decoration:none}
+h1{font-family:'Readex Pro',Tajawal,sans-serif;font-size:clamp(1.6rem,5.6vw,2.3rem);line-height:1.35;margin:10px 0 8px}
+.meta{color:var(--muted);font-size:.88rem;display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.hero{font-size:3.2rem;line-height:1;margin-top:10px}
+h2{font-family:'Readex Pro',Tajawal,sans-serif;font-size:1.3rem;margin:34px 0 8px;line-height:1.5;color:var(--gold)}
+p{margin:0 0 14px}ol,ul{padding-inline-start:24px;margin:0 0 16px}li{margin:6px 0}
+.ex,.tip{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:16px 0}
+.tip{background:var(--soft)}
+.cta{display:block;text-align:center;background:var(--gold);color:#1a1200;font-weight:700;text-decoration:none;border-radius:16px;padding:14px;margin:28px 0;font-size:1.05rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:8px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.rel{display:grid;gap:10px;margin-top:10px}
+.rel a,.card{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none;color:var(--ink)}
+.rel a span,.card span{font-size:1.8rem}.card b{display:block;line-height:1.5}.card small{color:var(--muted);display:block;line-height:1.6;margin-top:4px}
+.author{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);margin-top:34px;padding-top:18px;font-size:.92rem;color:var(--muted)}
+.author img{width:54px;height:54px;border-radius:50%;border:2px solid var(--gold)}.author b{color:var(--ink);display:block}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 16px;border-top:1px solid var(--line)}
+footer a{color:var(--muted);margin:0 6px}
+</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "كيف تسوي تطبيق ويب بدون برمجة باستخدام Claude", "description": "تجربتي في بناء تطبيقات ويب كاملة بدون ما أكتب كود، باستخدام Claude: من الفكرة إلى رابط تشاركه مع الناس، مع نصائح عشان تطلع النتيجة أحسن.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "ar", "author": {"@type": "Person", "name": "تركي بن عبدالله", "url": "https://k7w671.co"}, "publisher": {"@type": "Person", "name": "تركي بن عبدالله"}, "mainEntityOfPage": "https://k7w671.co/articles/build-web-app-with-claude/", "image": "https://k7w671.co/wall/icon-512.png"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل أحتاج أعرف برمجة؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، توصف الفكرة بكلامك وClaude يكتب الكود."}}, {"@type": "Question", "name": "هل التطبيق مجاني؟", "acceptedAnswer": {"@type": "Answer", "text": "تقدر تبدأ بحساب Claude المجاني، وبعض المميزات تحتاج اشتراك."}}, {"@type": "Question", "name": "هل أقدر أشارك التطبيق مع الناس؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، من زر المشاركة تختار «أي أحد معه الرابط» وترسل الرابط."}}]}]</script></head><body>
+<header class="top"><div class="in"><a class="brand" href="/"><img src="/wall/favicon-32.png" srcset="/apple-touch-icon.png 2x" alt="">تركي بن عبدالله</a><nav><a href="/articles/">المقالات</a></nav></div></header>
+<main><article><div class="crumb"><a href="/">الرئيسية</a> ‹ <a href="/articles/">المقالات</a></div>
+<div class="hero">🤖</div><h1>كيف تسوي تطبيق ويب بدون برمجة باستخدام Claude</h1>
+<div class="meta"><span>✍️ تركي بن عبدالله</span><span>📅 10 ديسمبر 2026</span><span>⏱️ 2 دقائق قراءة</span></div>
+
+<p>أنا ما درست برمجة، ومع ذلك سويت أكثر من تطبيق ويب يستخدمها الناس: تطبيق يقول لك كم تقدر تصرف يوميًا لين الراتب، وتطبيق ختمة قرآن جماعية مع الأهل، وتطبيق تصوّر فيه أي ورقة ويشرحها لك. كلها سويتها بمساعدة <b>Claude</b>، وفي هالمقال أشاركك الطريقة.</p>
+<h2>وش هو تطبيق الويب؟</h2>
+<p>تطبيق يشتغل من المتصفح على طول، بدون تحميل من متجر التطبيقات. تفتح الرابط ويشتغل في الجوال أو الكمبيوتر. والحلو إنك تقدر تضيفه للشاشة الرئيسية ويصير شكله مثل أي تطبيق.</p>
+<h2>الخطوات</h2>
+<ol>
+<li><b>ابدأ بمشكلة حقيقية:</b> أفضل التطبيقات تحل مشكلة تواجهك انت. مثلًا: «دايمًا أنسى وين حطيت أغراضي».</li>
+<li><b>اوصف الفكرة لـ Claude بكلامك:</b> مو لازم مصطلحات تقنية. اكتب مثلًا: «أبي تطبيق أكتب فيه اسم الغرض ومكانه، وأبحث عنه بعدين».</li>
+<li><b>Claude يبني التطبيق:</b> يطلع لك التطبيق جاهز وتقدر تجربه في نفس المحادثة.</li>
+<li><b>جرّب وعدّل:</b> قل له وش ما عجبك: «كبّر الخط»، «خلّ اللون أخضر»، «أضف زر حذف». كل تعديل ياخذ ثواني.</li>
+<li><b>شارك الرابط:</b> من زر <b>المشاركة (Share)</b> اختار «أي أحد معه الرابط»، وصار عندك رابط ترسله لأي أحد.</li>
+</ol>
+<div class="tip">💡 <b>نصيحة من تجربتي:</b> لا تطلب كل شي مرة وحدة. ابدأ بالفكرة الأساسية، وبعدين أضف المميزات وحدة وحدة. النتيجة تطلع أنظف وأسهل في التعديل.</div>
+<h2>أشياء لازم تعرفها</h2>
+<ul>
+<li><b>بعض التطبيقات تحتاج تسجيل دخول:</b> إذا التطبيق يستخدم الذكاء الاصطناعي داخله (مثل تطبيق يحلل الصور)، اللي يفتحه يحتاج يسجّل دخول بحساب Claude مجاني.</li>
+<li><b>البيانات المشتركة:</b> لو التطبيق يحفظ بيانات للكل (مثل الختمة الجماعية)، فكل اللي معه الرابط يشوفون نفس البيانات. انتبه لمين ترسل الرابط.</li>
+<li><b>ما تحتاج سيرفر ولا استضافة:</b> التطبيق يكون مستضاف جاهز وتشاركه برابط.</li>
+</ul>
+<h2>أفكار تبدأ فيها</h2>
+<ul>
+<li>متتبّع عادات يومية (رياضة، قراءة، شرب ماء).</li>
+<li>حاسبة خاصة بشغلك، مثل تسعير خدمة أو حساب عمولة.</li>
+<li>قائمة مشتريات مشتركة مع أهلك.</li>
+<li>اختبار ممتع لمتابعينك.</li>
+</ul>
+<p>إذا تبي تشوف أمثلة حقيقية، كل تطبيقاتي موجودة في قسم <b>تطبيقات ويب</b> في موقعي، وتقدر تجربها كلها.</p>
+
+<h2>أمثلة من تطبيقاتي</h2>
+<ul>
+<li><b>مصروفي الذكي:</b> تكتب راتبك والتزاماتك، ويقول لك كم تقدر تصرف كل يوم لين ينزل الراتب الجاي.</li>
+<li><b>ختمتنا:</b> ختمة قرآن جماعية، كل واحد من الأهل يحجز جزءه ويشوف الكل وين وصلوا.</li>
+<li><b>وين حطيته؟:</b> تسجل مكان أغراضك المهمة ومواعيد انتهاء وثائقك، وتلقاها بسرعة.</li>
+<li><b>شوف لي:</b> تصوّر أي ورقة أو فاتورة أو علبة دواء، ويشرحها لك بكلام بسيط.</li>
+</ul>
+<p>كل واحد من هالتطبيقات بدأ بجملة وحدة كتبتها لـ Claude، وبعدها تعديلات بسيطة لين صار جاهز.</p>
+<h2>كيف تكتب طلب واضح لـ Claude؟</h2>
+<p>جودة التطبيق تعتمد كثير على وضوح طلبك. جرّب تكتب هالأشياء في أول رسالة:</p>
+<ol>
+<li><b>مين بيستخدمه:</b> انت بس، أو أهلك، أو متابعينك.</li>
+<li><b>وش المشكلة اللي يحلها:</b> بجملة وحدة.</li>
+<li><b>أهم شاشة:</b> وش أول شي يشوفه المستخدم لما يفتحه.</li>
+<li><b>الشكل:</b> الألوان اللي تحبها، وهل تبيه بالعربي ومن اليمين لليسار.</li>
+</ol>
+
+<a class="cta" href="/#webapps">شوف تطبيقاتي ←</a>
+<h2>أسئلة شائعة</h2><div class="faq"><details><summary>هل أحتاج أعرف برمجة؟</summary><p>لا، توصف الفكرة بكلامك وClaude يكتب الكود.</p></details><details><summary>هل التطبيق مجاني؟</summary><p>تقدر تبدأ بحساب Claude المجاني، وبعض المميزات تحتاج اشتراك.</p></details><details><summary>هل أقدر أشارك التطبيق مع الناس؟</summary><p>نعم، من زر المشاركة تختار «أي أحد معه الرابط» وترسل الرابط.</p></details></div>
+<div class="author"><img src="/apple-touch-icon.png" alt=""><div><b>تركي بن عبدالله</b>صانع محتوى تقني، أشارك أدوات وشروحات تسهّل يومك، وأغلبها أسويها بمساعدة الذكاء الاصطناعي.</div></div>
+</article><h2>مقالات ثانية</h2><div class="rel"><a href="/articles/vat-15-calculator/"><span>🧾</span><b>كيف تحسب ضريبة القيمة المضافة 15% وتستخرجها من أي سعر</b></a><a href="/articles/remove-image-background-free/"><span>✂️</span><b>إزالة خلفية الصورة مجانًا من الجوال بدون تطبيق</b></a><a href="/articles/free-qr-code-generator/"><span>🔳</span><b>كيف تسوي رمز QR لأي رابط مجانًا وما ينتهي</b></a></div></main><footer><a href="/">الرئيسية</a>·<a href="/articles/">المقالات</a>·<a href="/#contact">تواصل معي</a><p>© 2026 تركي بن عبدالله · @K7w671</p></footer></body></html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://k7w671.co/sitemap.xml

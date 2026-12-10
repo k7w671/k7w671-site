@@ -283,6 +283,7 @@ html{--cfd:1}html[dir="rtl"]{--cfd:1}
 .kpi b::before{content:"+";font-size:.75em;opacity:.8}
 .kpi span{font-size:.72rem;color:var(--muted)}
 @media(max-width:380px){.kpi b{font-size:1.3rem}.kpi span{font-size:.66rem}}
+.artlnk{display:flex;align-items:center;gap:14px;margin:14px auto 0;max-width:640px;background:var(--card);border:1px solid var(--gold-soft);border-radius:20px;padding:14px 16px;text-decoration:none;color:inherit}.artlnk span{font-size:1.8rem}.artlnk div{flex:1}.artlnk b{display:block;color:var(--gold)}.artlnk small{opacity:.75}.artlnk i{font-style:normal;color:var(--gold);font-size:1.2rem}
 .rtick{direction:ltr;margin:16px -20px 0;overflow:hidden;scrollbar-width:none}
 .rt-in{display:flex;gap:12px;width:max-content;padding:6px 0}
 .rq{direction:rtl;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--gold-soft);border-radius:999px;padding:8px 16px;white-space:nowrap;font-size:.9rem}
@@ -879,6 +880,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
       <button type="button" class="hubt sq" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/p-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
       <button type="button" class="hubt wide" data-open="skills" aria-label="مهاراتي مع Claude"><img src="wall/hub/p-skills.jpg" alt="مهاراتي مع Claude" loading="lazy"></button>
     </div>
+    <a class="artlnk" href="/articles/"><span>📝</span><div><b>المقالات والشروحات</b><small>شروحات بسيطة بالعربي عن الأدوات والذكاء الاصطناعي</small></div><i>←</i></a>
   </section>
 
   <!-- WORKS -->
@@ -1241,6 +1243,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
   <img class="masc fm" src="wall/char/mw-heart.png" alt="" loading="lazy">
   <p class="thx">شكراً لزيارتك</p>
   <div class="en">TURKI BIN ABDULLAH</div>
+  <p><a href="/articles/" style="color:inherit">المقالات</a></p>
   <p>© 2026 تركي بن عبدالله · @K7w671</p>
 </footer>
 
