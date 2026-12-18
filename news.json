@@ -1,37 +1,85 @@
 {
- "updated": "17 ديسمبر 2026",
+ "updated": "18 ديسمبر 2026",
  "items": [
   {
+   "k": "tech",
+   "t": "سبع ميزات جديدة لمستخدمي نظام أندرويد",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "جريدة الراية",
+   "u": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPWkZjb2JkSTk3bkpLZEN6d2J5STZyM01OMFE1eU9BRWRPMFU5Tlo0ZWlseDN3eHJqbDRYcWc2NGNEZnh4cjQtc2lMWnl1NkNPSVpQOERYT0JSVFB1N3JsTWVseEtaUUZId0RDRGZRcjBFSlA5UkV2dHluRmhvUndDZkNXSlozMEVLYjQ4MWFBMEQ2cG0wNG9VMFd4ZzU5REVQZ2o2UnMtemdhY3ZvOU85OG1TaDh6ejdkNVV0bno0aU5TZ2dMZVk1WmFWcGtFMF9Eb1BPVHdaWmcyQmtRYnlQc0UtNFZXbW1XMFpmQWwyUkR0czVZUDFnZzZHc0d4b2JxWVVhQTh1M24wNEFXcjF4d3VDZDR3THBiZlRRYy1Ca29xZ1FSUThtcG5rLVh6a2lwaWVVVGpKR2VuaVRWaGNOQmpPUWtmZzhUNURXMVJB0gHTAkFVX3lxTE10UjMxUWc2cVFWa3lBeTJJaUhpS0JKMkNCSWdtQ0g4SEU5UHBXS2hldHUyTjg4TlVTRmVSWUEtRTEtTUt3X3JreHJOU0ktejI0MFhNYjZXbTcyclpZUHlLZ1RyZ2o3WVE1TjkzNEtibmhYZ3Q3M0ZEMGNtS0RkMlBHT1RFdWNTOVpreFJGeDNMeFpmVDF6NEtoRzN3eHB1dVZJRmxjZWdjVWJRQUNEMHRpQVJ2VjZaa0hmZWVXb19EeE1ha3BvTVRoUEdMWnpJcXBtbmstSzg3V3ZOdjBVMWRPRnpMU1BTNEphYmJ0WTNRWjRxZWtVUXAydTJ0alNQSkJsNm1uUmV1UnNTMHNCbEtPTFpxRFNUMVFSMXRYaHlWek9STVRFbFdLVWJfaWtjRnNJRUdIOVRUWE81VThHR3BqNzktdHV6UHFpZzNLQ3hRVHlocw?oc=5"
+  },
+  {
+   "k": "sa",
+   "t": "سمو وزير الدفاع يلتقي وزير الخارجية البريطاني",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NWW1mU25ldmFsLV9aMDdQTlJnQXdGWDhJNkFBUGNZM0dyN2N0bV9SN1BJWUIweUNNN0tyTjloZ0FLN2phb2c?oc=5"
+  },
+  {
+   "k": "sa",
+   "t": "وزير الدفاع البريطاني يستقبل سمو وزير الدفاع",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PRGtHYkdpTktEaXJ1SF9RVkpfakFtZHlCaVZFVkpUTGNQS184MS11V09saWNJd0VZRGhmWmZhS1hWc2ppdGc?oc=5"
+  },
+  {
+   "k": "sa",
+   "t": "\"الشؤون الإسلامية\" تختتم المسابقة المحلية الرابعة لحفظ القرآن الكريم والسنة النبوية في إثيوبيا",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aWGREa2hnbHdTX0VIWFM4c3JHVTY1djFNbng1Y1dRVnpQOG0zd2hPX2syb0JVQUpqaWt1eXRYa0hhTWVwcHc?oc=5"
+  },
+  {
+   "k": "sa",
+   "t": "بيئي / متنزه القصيم الوطني ببريدة يشهد ولادتين جديدتين للمها العربي",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5OZVRJZ0tFNU5xV1BtQ3IzZVRWbUQ3T19fLV9ENWtBbnhQaEdacFZ2RzhGZjlxSlJCbDhJWjNVVFJqSG9PQ1E?oc=5"
+  },
+  {
    "k": "ai",
-   "t": "«هيوماين» تستعد لتشغيل أول مجمعات الذكاء الاصطناعي مطلع 2027",
+   "t": "وثائق سرية تكشف خطة لـ«ميتا» لرقمنة وإتلاف 20 مليون كتاب لتدريب الذكاء الاصطناعي",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "عكاظ",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lUzJZQ2phQkdzTDhpTXhvS3hfdWVfdV9QSnU3THpoTDNyS0t3dXBjZDcxUGRWbTFvOS1VWE1yT0JmaHpXeGdzcHdrZ19QaVFNQVB3ZtIBVEFVX3lxTE5zYkwwSmplb2VoY29wUTVkQXJoeHNDR21qSVZZRl9CN0NsREgxaHlMRzBZWGt3b0xocXlURkNVRk1FT2tyOHREV1JHV25wcDNiaHRXdQ?oc=5"
+  },
+  {
+   "k": "ai",
+   "t": "رئيس «أنثروبيك»: لا نعرف كيف تعمل نماذج الذكاء الاصطناعي",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "الشرق الأوسط",
+   "u": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxOZGhZMDZjRHBMaXlXNFZIc1h1M3lWYXJGV29XS1pZVmMweXFrdmdRejVISVNzUW5BanJKOERqeVVIRTJhMERLbmtCU1paeXFmaW1BcG8yT1dUS3NDMXZobjkxR3dmMEZ2c2lxdi1Rekgxbm5nR1pTcHBrV096c1VoN280SVlIYXEwWGtsV1hucFFVYm9jaUVrb1ZDMTdtXzkzYmFjSlFNbmtmSi1vTDNTX0N0RWY1ZUN3cHExQk81Q0l1MTRZbjhTYzZqbHZBb3YtV2NoblhJZ3l5Z3hrcnkwYzVkcHo0Z0Zic081NmZCVDdPaElieFBmVGEzVGJINllPdGYzWS11SWNGdFlOUW80YndiUVlLbGtfaG1WZnlNQy1VUkZwd2FyZXdVQ2tTTXB6Q1diNlJZNUxKVGlUckI4YnhOZF8tdDFOUFBxQ05sN1Jzd2FuODZ3LThEek9PcEo2TFVPdFJyeU1uMG1jblAxZlBvSmFlTmY2OE11ak5lZzJqWWpNaEZEclF6bEJGbTJvWHBLQlJtRmk1T25VYm9UOUtDX2xpTFJEalA2dFBINDZKcDJsYkczTkJsdnluX3JsN19tS3pDT1BWd2dudWc1NmwtVWd0Q0I1dmc1VEcyb1h1TGYwTVFGUFp6QjZZUS1VNXlLRy1TZXJOekt0?oc=5"
+  },
+  {
+   "k": "tech",
+   "t": "الذكاء الاصطناعي يختصر أسابيع من العمل..تقنية جديدة تحرك شخصيات الألعاب في ثوانٍ",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "18 ديسمبر 2026",
+   "src": "اليوم السابع",
+   "u": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNLW1PdkZ3dTB3eU55a2NlUUNqT2kteTNwaTB1VC1kdDdSa2dWbUMxWFVpcmJSWlRiam1ZSEZuOWZLdzJ3a2R1MmZGdm83VlY4XzNsMkdWd2FvQVotLU81ZVlaa1NiMDBVSzU2eHZmaHlCZ1F1azJuWnZXQmZ6Tzh2Uk9aMW5LeUVIcXYtMkZ3N1dGZHpuU01zbzJzdElVN2drdUJzWmJRMzdxYm9KMFZVMzNfS0N5VkNEYURPX1RrN2JGd1gxZzg5emFZaDJ4YjlTLXJVV2FWWmllM2NXU1M0X09ib0FIMHZsQjF6enRvR0hSNXk5bW95cVRFT2RYN1hlZW1aMjB2U0cwYUdqdGtwRVFtR25sM19SdnhKRW9IUm1yTnJWRUxGMU9qTkxsRWh5eERFYmtXOVFLOEg2SUFGODRzQ1paMmR4Vnpaclp1V284Sk5xeFBKQzUwS2d5eVRYSGhFX1Y1R2hHUHRyMmhocDMwU3hDNkdoT1J1QnpIa1huMnJBNEtZdkdDaG9id2wwVlZ3NWdzZFd6XzhacDRwVWRFcmh2SHAxbnpWQXdoR0oyMHhmWW5mbTRhWURKeXhaZm5iVXVUU2VEWnlUMmhJNDVtVWxxWFEzQzdGTmFTWmh6UGtfZDZXUm1JRzhmWmh5b2tWbXJmdTlFQW1kX3c4T3dBV0xrbTJQVUxXMW1JRdIBigRBVV95cUxPc0dfVkJBb1dhQUhRY0dKSzFPQVVnRzRpcWZMRHNfLUp1WWJJQnlzR3RXTWU2OWQyMndyNnVSSHByY3NEaWExQkdQQVVfcmFJUmFBWkJWRVF1cFhjeTVDZ2cweXVMazF4cVpOWG15d0tZd255MktqZ1BHUXE3bzBneURVZ3BCWllENnR6UkNHNzFWSVEyb1U5dUx3UjhoelV3Z3l6S0kzYWQ2M1lObUN6QWtWLTNHRUl5dkpDaURlZEIxX2pQZ2RqS2JLS0JoVFVQN0dBWHZ0REJWTmZHdU9LNjZac2ZsSHF4eWhzOGRtczhycmhNLXVBeXlaOEU3Z0ktN1dnTzQwUzExLWlYcC0yVWI0YWM0U0ZkUFVrX0tib1NiekZJTVdoODk3ZWdDR2c4THY3MjRNclN5S2hjTWxCN09HYkx6WFYtbTdzUHY2bFlpYzFFWXp3Mm1nNGNtallFWXRNMFNoWlN0dmFjLUl6NktVaEhfTWtDNllycnZkNEozaWNzMnVaTDFiRDFtX2RBeG1xUGdiYzF5VkhnbnowTE91SzBSdFhvSzlMbW5oQ1VCdFBGRkl6d21kQkpPZWFKSnpXRVY4MHBjUllhM0hHcUpHZ0FQQ0ZJWjIxTkxWQjQ2MnByQllBLTQweDgzS3pSOUt1dDdwbnE5TEpqREE0RnphNllXdzdHQUE?oc=5"
+  },
+  {
+   "k": "tech",
+   "t": "تقنية تصوير جديدة تعزز دقة علاج اضطرابات نظم القلب",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "17 ديسمبر 2026",
    "src": "الشرق الأوسط",
-   "u": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQWXBVUEIyRG9XVFdfRTVqalFBSnFqTzcwRGZNd3dNRkx5MFhvS0pWc3RWRHVMdGtCTjF3dkdZNDQ5UTFhbEdGNDFINURwWm9rWVhVelFvQnk4Y3RXb1J3MFc0M0g5M3BJNXhvTWI3Mml4WTIzLVBTLXdsMTBsS0xwaXgwVy1OakNmekpqSVBlWkJCb01UQ1JxczdaWEJLakhRbTZhWi1NYkF4dDlOQ2ZOdUdaT0ZfTUpQQ1RVdG1TX0wwbUF2dThDamlJbkFuYzJabmFtTloxNEdHb2xvQUhYa0Q5QzVqb3JPVjNHdmxpclBPQzhicktxYktCZFR3eFFMOHRtelM3cEg5UUxYakdFUnJGck1ybWVaa19nQzFvUnJlMFZXNk4tZExaaFNnYnM4ZkVkQ25telRFX0dHQnhWT1ZQYjFvVTQ0VmJwd2Y1UzFwdWRabFdVTDlZUExTZndOWUEwcllWSjRnc2I5VDVwbmZBTmJ3ZXZub01vWWwxaXVfLUFnVDJkbEhqUk02YTR4X1dpTEZWZGRDUkJFdlUtQjZtbVIwaGs4LWhxc2NTQk15cVB2WmV0Tk1YS0ZDZEJMNzZfd041R0d6NGs4MXVHd3ZhN1kwOTMzeTZUSV9HaURLNUYtVDFUcUtSeWhocGNSd2RIYWJXUW1PcUNuYmxpYUJB?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMixANBVV95cUxQQTIxLTlRSjJsdHJZdmw1dXdkUTJrQ0lIX3V3V3ByNDFfazl4R2lUT2Rqa0Y4LU1weDZVeXdINjNVbXVaSWlmWkJoSmt2cldCWDBvTHBYdkFSbkFCV2IyQ2VWbHVLZ2kzU2JqX18wdDdXYW15T0Rqd0djWWRHcWRlVUw1Z2xNay1LVnN5cUNxbHRUdEY0RmhpaGE5TDFPdVlvVUtaQjgzNVRRejEzRjdqRVljb3hhRVp1WW1HUXBscmlQRmZ6SjItaGtQbDkycV90SEhERXkxQ3NXT0R2Zjhwc2FEWjlsNWdFVnVVZkhhbjJoNjQybThVR29STENGc0FFdlJTckZiM3VzaU1mZmstWTdUdV9uSEN3bUpGNkNQVk03TWFUdWJPWGxFTElSUmRTMnUwTk1Eck9GMFBFSnhuMEtGYTdPUjNtcTl5TjBMV1JQR3VhZDFSeTdjTXlVYkE0S1BHVWtQU0o0c25BSUlzVmhkOGhpZWZxUXNfdURpcEVZQjFUTXV0UlJ4NVppNjBfQ0pvOUNiUXZMTXhQS3pkQ1F5ZkZzTjQ4RWd1UWtoQVhUTmlUTWkyMnhSVDNsSkVHclJWLQ?oc=5"
   },
   {
-   "k": "sa",
-   "t": "صحي / الهلال الأحمر السعودي بجازان يكرّم المتميزين والداعمين للعمل التطوعي لعام 2026م",
+   "k": "ai",
+   "t": "هل ينجح قانون عمره آلاف السنين في حل معضلة الذكاء الاصطناعي؟",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "17 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBUbUc5dmZsMHUteHpqandxc3U5dFhEZHJGVWUyWXd1eGQ4ejFPOXpyeFlFV0gtTVMwUHBwUW1HT2w?oc=5"
-  },
-  {
-   "k": "sa",
-   "t": "برعاية سمو وزير الطاقة وزير الصناعة والثروة المعدنية.. توقيع عقدين لتطوير البنية التحتية الكهربائية لمراكز بيانات «هيوماين» للذكاء الاصطناعي",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1udTd5RGNLZTV2OGdlNHdQZFoxY0MwTGkzLWlqa0hfYWdMSGxXNm1GZnUwM2x4QS1JM2hjbDNQUHQ?oc=5"
-  },
-  {
-   "k": "def",
-   "t": "\"التحالف\" يعلن اعتراض وتدمير طائرتين مسيرتين باتجاه الرياض",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "مرسال قطر",
-   "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPc1lLWXBFYnRuQ1UzWUx6X3FLYlJFYlQzRVFDbVozWTFxeVJoQjRrY0l2dDdsVmdfRFRaTjJveHZKcTN1UXhyRWpXR2VrNFpkdUtTYTkyMFhzTGJaaWZpRHhTSnZfVWtRLTZTSUNjTUEtLWZMa3l5dlM2elp3NFJqdzNDTU9tTWpraEJ6R01qV1RfN3BSZ19QSmM1RjlUaTFKc21nelRxR0dQQ2lFVWk4QVh2QnotdzRTVWZVRWdoZXFTa2NuZmJEMUJISVE2N0dSMUFybmtLU3hNeXVyVGlYUGlFNmg1NXdYeGZyRmNYYlZxa1NqZkhMOFJTdnRhWHVxR0NEODJ2QTM0c3Z2di1rR2JCQVFkMjEwTWkydXVBRQ?oc=5"
+   "src": "الجزيرة نت",
+   "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQkFVcVFOeDZWSjRySW5LU3dlel9mbm51bzRDUE8tY1pXU3JNNFRoSlg3dGcxOEVOWlQ2Q1gwaHFNeC15aEVKNlZ2a3BqT1cyRHBYRTc1cWUxQ1JtNTdMeHN0Y0VQYy05cWVKUnZLRFkwblg2Y1Y0UmRNcHRZYVhVejkwWlhLdEZoamdsUUtPTVhTbWMxa0xSeko0UHFDQ21xeFdsRDgzR3F6TEE4Q2hlSzZaOURZcjZXUDRkRjBNeWtORzNDdkk0YTFyUmloU2hUbHBkOVBKY2NhdER2ano3c00xWEEtOS1yS1h3WnFUd2hDSWNldk1BWDBKT2hQdmlpX1dPMmJpZ1RGYXRiaXp2cWdpdmU0bmRya0V5eEJCcWJfcDBWVGVYM1dSOXZRb0RoZC1UVXZLNUtBR2FERm1ieDZveTlxQQ?oc=5"
   },
   {
    "k": "ai",
@@ -42,44 +90,12 @@
    "u": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNd1ZRYWdJVW4yeXNBV2c3bXFOQmdSYjdrd1RUaUpCcVZyaTNpNDEza2g4MGVocDYwRDVWTlE2UUFNbVJjM3lYUVc5bk9zUTFnU2hxTjA5U3FZSVRNcVhiS0JIb0FHaUg4ak9oOUZ2RFgxSWEzc3dDSGNXckVkc0lTTnlINEtjSGJDMzY3ZnRSSkpPbEs0WjB4eGo0eEZnUUZNeklFWmlhWFNGcFBxd2VhUldDN2gyQUZDNlltR3hLdjVRMGhrUmVySHVjUUQ0LWpOR2hFNWlCSDJHUTl6OWJ5WmJWNmVmZGN6czFkWmxCTTI0SGtsQUtxaDhCNHpQN2Z0SFZoVEItU0Q5NlJsRklXck42elJxV0NrVzItMU43YW52N3dGVHM5VnZSODFvY25ZSmQtQVBnYkNjaTZtRnVKS3JPVVZ3WExzOTNuNG9pT2RYQkY1RmhNVWNHZnM2bnE1c0FjQ2lRaEljLWlMMzRfZktGRlBNVFBmWVBPQjdmN1NWV05GaHhXeGZ1OVhJZ21NdWVoUGdGMDI4WmREeE5NSjVWUG1JcDdoeVRObXBuRVFXVFFDYnU3N2VuUFZtOHdMczNhOHRwLWFyNFU1Y3ZXUWRnWTRHd3RWa1hTZEtMRU50MkVNaUtkU0taRDFXOWg5dGcyenZyTFQxdw?oc=5"
   },
   {
-   "k": "sa",
-   "t": "«سدايا» تطلق النسخة المحدثة من وثائق المؤشر الوطني للبيانات «نُضيء» استعدادًا لدورة قياس المؤشر الرابعة",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9nOVNHWTlzYThLNk9scVVQeXh3LUxvTExWOTA1N01qdTFRZDFObk15Y21ZZjFfLUtscE9tR2o3SEQ?oc=5"
-  },
-  {
    "k": "ent",
    "t": "يوسف النصيري يقود الاتحاد لتجاوز الرياض بثنائية",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "17 ديسمبر 2026",
    "src": "spl.com.sa",
    "u": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPYnIwRWlFcjU3MFRCX0F4RnZtc25JT2ZBemV4aE90THpHQXdNNXhNYWtScDBJOWw4RkFuTE9qYWxDdmEtN0NjMXUzT2xCU2RQWmdmQ3M5QWtxVEdDVTNJZ1A5VzA3cWJQcUozZVRxWVJtcXFsc0M0UDVUaGNNZUkxRUJOSUNnU1ducXJFZGM5OGRIU3QyVnJyYnBFRHRlNF85RnlfLUNFdzNveU1EMGNzajlDdTNuNlRzVTZzaVpMX1g2cHJOX2JOYnRBT0xMRnRYMnB6LUJQNlU3TElGMk54LXBTSnJ2T0I3UEo2bkd5bTNzQ3Byc1NWU2lmZlpSMnZfWXZOS3YzM0pzSENyWEF2RXBDVGRJdWswTlR0US03cmxqdXNZT0p2T1g2TV9BbU5aQWxKaWNHWmJnQVQtUjc0M1B0Q0Y3Z3pXS3FsTGZQckNYOVk4WEM3ajUtNVBUbEhia0djOGNSZlUzR09fX1dxLVRWQk1US3ZiMWk3dVpqZWZ2c1pQbFZnRHl2LWxFMW5HX01xckxn?oc=5"
-  },
-  {
-   "k": "ai",
-   "t": "نصيحة واحدة لحماية بياناتك الشخصية من الاختراق والاحتيال في عصر الذكاء الاصطناعي",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "العربية",
-   "u": "https://news.google.com/rss/articles/CBMisAVBVV95cUxNaWM1V29jX1Y2MDRtTjlRY1RoYnZieFc3YnZyWmNqazdKcUktY0JSd0N6aG9iUmpKVjByZ1YzcktnRFJVZEFlWmMxTzA0YWNKbTN0VkxJYk41UGZpcnpIY2ZZMjJIdUlYTGlnR2l3VVhiYTl5VV94cUlsc1l0UkpKdndnTmZscmkzS0t5cjUxTHhNa0huZVg2U0Vrd1llcmtWRWJQYlREMXpmdlRLVjBBU1NzUF9pS2dxX1lZamZWSmUyY2xqS2dlVDF2REZxUWI1bmpnUjFZTFd0N2FTcmdDWUNUSnQ4LTBBWVZxdGVSQnJzOHhQMkx6N1pmYmVKQ0xYWnJZTnVTbWd5UkdOalE1X2ZjZlFkdVlJNW8wMjJuZGYwMlp3cXZNRDljOWxYdXJtdjdkNzNFR3Bqa29QenIzQmF6Qy1wQTJhbDBLNVNtdDZ2RVo5NEtHQU1sbzcwRzBnZjJ2Y09LVXdjWk5uSjhZWTF5MC0wdHYxN2FXQ0l4X2FJelQ3MHlBZENtak9PUEhNYWdDNUtJSEFITnBqZTBlNDRvUnZjenZfYTZVck1PNm1ESHpNYnM5WUp5cEF3bHAzOWJqSFRubmhJWE96QTR2Vnc0SVpDWmNKTDVBbk1semNHd2EzVzRHSm1jXzFrSkNUa0J1TV9OOVV0T1RmbXFHZEdqTnNIZGhQTHN5c2JwQ0ZyVWd4VGJFb2Q4bmV4QkRZNEZCclQ2UXR1Mmh1TEZMZ0c2VnRrTlRBeVBMTkdncXN6SDhwb3hPaFZYYjZhWXQ2blo0bTVLYmtQRU1sNlFUVjFpSUxkMzI1SE9xRHFTaTM1S201YVhPQXVYYmdyR0xqZzRlbmdqTm5EQ1gzX1hWbzc1cENJazFCVWNUd25qSldGTDA3R0NkOVpDMUhGZ2E30gG2BUFVX3lxTFBGNTRRdE10dll4UGVwOERqakN6V3hsNTBUMzB2b2djZDNMdnZEcUU2bG9Jc25leUFkLS04OHNGaF9RQnUxZl9icXZTQWRaaU1DY1luby1SanVQUmZqVlFnTE5WWEd2U2NWcGtxbTZKWGdsMHQwajloV0pQM0ZrRXRiTTRmbzRhZERyOE5RMFFmQXdRbHJWSDdnbDZxTzFXRlB0Um1WWTQzSnBLMENCdGgyYWVzT2NnazUwOTIwS2VOcXd3TnY4X3ZRNGtkam1aTXB4YWxpcGsyZHE0RzN3b05kTGxGRGI2X3BtaWdpRTdwMDNyXzBVUmZBSHl4YW9jd19BRFNzMVFhVHVuRzNSS1BMUkhwczZwQXhTVjBTajluT2txdC03dnVkbXlXOTlhd0Y4SXY1UWZZcFpFWFpHTUQtSl9GSGxlTjBtVUNIbHZUNUpVNzhYbnJnVWFIT3JzTjJwbGZVVDNuUlhhWjVxRDdqMGFaTlU3aVFleVJwRUFrX1lpS185bkl2c0VSbVVNQ25ZejZUREZtdHF0RURTVnctYWhOVFR6NXhOX0dzS0FfR0VwNDZTWlN6M2ZYRXJ5ZHBkY0NaM3lveUFwUm15VklOdER5OVFWaHFVbWczZDhWQmV3Q3diRG1URW9GM1Fid1JPTURfbjh5WDhhMWhDWlJtanRoWWt1T3JoM0pFaVdNMHlodWstUTV0LWd3NGpJSE9BdU4zdnI4SWVreGxQOEkyQVZud2w5TDBZYjRiaUxrWi1QZjRKWUpsM0tnTTNWc0h2cDNWNUUtY2tTaVBzdjdwUGMwTDBFRlJXWkRGUVR1SUV6RTh2Tmh2d2FFZm9KeVNIQ3RwWmJIb2ZVX1VkalpmQk1qdXZDSVltN1lBRzkxOW5yMTJwWWJndDNvdWJuc2g2ZzU0TUE?oc=5"
-  },
-  {
-   "k": "sa",
-   "t": "\"الخيوط والألوان\" تعانق صفحات الكتب.. مواهب سعودية وسورية تلتقي في معرض الرياض الدولي للكتاب 2026",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE96V1ZOQTlQY2stQUdfWk56aUEwck9EOFRLRGxqVjVpUk5QYV9zVWpzZjZwalJLU1JLc1RjdG9nUHpOOG51VGc?oc=5"
-  },
-  {
-   "k": "tech",
-   "t": "تقنية جديدة لتحويل مخلفات صناعة الورق لمواد كيميائية ومنتجات متجددة",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "الشرق",
-   "u": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPekk0TmtVdDcxaUVRbU9VM1lSb0U3SUxyQlZKLTJDRU0yaWU4Y2l1cEMzMmtPMS1xenBnNzlNak5IbnlTMnVPcGx4Q09Ba3M0V1Q1Y1l4cjBqeTdjcFVMbllheXNGZk1MbW5HVUd2UU9mX0E1WFRMR0l1UTFWV3BFUU9QaFhWNEZ5Wm5rVFl3VzNJVUI2UW4xMkpkc0RRZGl6MlBBR0w1VzJ1ODE4QVJQZHRtakxWM0FpQ2xGQi1ONkQ1ekNFa2lVRVpueG1vdzBOLWh6T1FnTFZPR3R2V1JnWExjMjg4U2ZjQ3UtZ1ZmYVJNZ2VRNFgtRFZLLUNremdnZWhqNkF0X2NqZFUxMTZoYWN5VDVabEdyT1N6WFBWRWJEWTRHcmJBbWQ1dFNua2hSZzBVZDNSTzNzN1RzS1lmR0ttOEo1V0FfbFJaQzNqdWY0STlsLWgxdVlWUG5ZWlZ0UElrZVVkTFU3Nm9vTERrOUdLWW9nOUYwb3JwcGdnbHZYWHJzWUwwZkpQUW5LeHlJcFNRRjVMVTJhMlBzZFpSOVBvUF9VVmNsaVJubGIxX0UzLUxxYlI0eXhQU2Z0dkFqUF9HeTdsLUNFNUhaR1g1ZFNhMFl1b0JtOWVvb2lmTWdZVjk2YlpNYXY1dTBDR0dBYU8zejJB?oc=5"
   },
   {
    "k": "ent",
@@ -90,28 +106,12 @@
    "u": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOWlFSOVVYNmFWbzdNdDk5XzZjOHBUSExkWV83TVpnT09zQXR4WnhOaUpBVjJaNFB5eEF0Z0Z3b080SGw5OVVpUkc5ZjljeXhHWmgzVERqMzU5Y2U1dXN3cGZ6cXRCZDZHRHA0Y0xDU2s0TDVqWm15S19rbHpUNVhuaGFVYWFXNTZUaEFTT0lOSHdTMWFjNktvZ3kxZzhKcU5LbkFWWVh6S05oVVRQYm1Bd0w3aG9UdkI4aFVZcEhGTnA2NGZicTVkT2toQlF3MllXX1Y5UWR4TmZKcnQzVmRoQjNYSjhlZXdCT1U4NndRZGN5eFpNLXM4VzdBeFhwZDh1MEs1NUZ1a2ZTZzNFcG9mOFZqM3oyS0VEZUFQaHk5b3VUUzZ5X2FXQl80Nzg3OTN4RkNnc3pldDN1dmJZa0l3OUg4ZGp1aHZCVlJ6eWJMN1gtcmpydkIwWjJuSW82QVlwQ2VEckZvOVRwRGJRNWgyZ3ZtTmlGMjRzOVZ2VTR5cmVXdTh1Wlh5NGd5dzRQSUpMU0xlZC1GblhnNkZkMGM4a0ZnUTY0UnYyaXBXdm9yeVRTZm1nN1NFdEhwUHV2UUgxcjZ1anM4by16Q0U?oc=5"
   },
   {
-   "k": "tech",
-   "t": "تقنية جديدة لخفض تكلفة الكهرباء اللازمة لإنتاج الهيدروجين من الأمونيا بنحو 40%",
+   "k": "def",
+   "t": "التحالف: تعرض محطة لتوليد الكهرباء بجازان لاعتداء بمقذوف أطلقته الميليشيا الحوثية الإرهابية",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "سولارابيك",
-   "u": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNZ1RJUFVIbDZvQWVWQlpCY21vVEt4V3R5NmJMWjI2T0ZWZi1ZTS1FY0xXZE1ES1hoZXlVTThwRkx6a0U4Q1Z1cE5NazZZNzUzX2NtWE5jRmFCbWhnVVg5Ym0xbDVmUXRacUJPQUdwRERrMmZseTIyNk1DS3JmM0Q0U0hWdnpVend3VjI5bzl3WVZ0Zl8way10VUtwSXhnRXhzQ2o3THY3eVE1TzFveWpGV0dmN0EzQlVzNlZUYmxub1lPM0RKMDJZNmc4OXRScVpHcHRKdEVyUzB3U2hTTHpBeVM5cEFTTFNsbENMVGRtS05aN1gtdF9vVkUwbG9ONUhZQThIQmIxeXhEUGxCNXdMQ3ZyZF9neVRLN2I5MDZyN2Ztbi1ySE5sLXZVcGNvYVptZEM1dUNhc29SYUZKaU8zcHBKZ0h5SnVVNm9RUnZRaUpyWVlxQzhfNURSSHhpNGRMU2dUZzN5UV9KQlREZFRuaEFNT1pxclVnQ1FORTF0UkJicnJKM1JxTDZEaVNRVGtFT3U2R25kcFo0UjhaVl9EM1FPR1B2c1I2cTAxYkRPMl92X2V4T19TRkJfSXFFZ2pBUUJzelExWW5qVUJPdUhKSWxEdzZqX0pGbFJMc2RjMkxYdmRFbVo2Zg?oc=5"
-  },
-  {
-   "k": "tech",
-   "t": "تقنية جديدة قد تتيح علاج سرطان الثدي المبكر دون جراحة",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "الشرق الأوسط",
-   "u": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5"
-  },
-  {
-   "k": "ai",
-   "t": "الذكاء الاصطناعي الفائق.. قدرات تتجاوز البشر ولا يزال افتراضيا",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "17 ديسمبر 2026",
-   "src": "الجزيرة نت",
-   "u": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQeG1lc1NoVWdIeThQNGpzY19WZTI2UGxxc2hreGpwWk5LU1g0cDFHRUtiTWo3cDJSVVRVOGZyU2F4M3JxUFNNdlZzdUlLdmE3aWNtTGVrSkx6UmJERUlHdWJuanpsMEJGaVg5eUFZVDRaazZCS05vMHF0UENfVGtYV0hma1oxYlVDQzZ5UE1lbGoyb1hnc2lFb0M0aG9vNHZrcGNNRmo3NEIxeEF5UFJoeVMtU1o0MlgxYnJVdEpaWGd5WHc5NVVLR2FRejViem93NVdDbFNnMGR4MGtfZzBDdXI2N1I3NUlhOEVVSmlZTmtKR2d6cDRrN2k0TEJ3MmVCM2tKbXZsN2U1NVc1WkxSRXJsRllXdHlta2lDYTZfXzdiZ2FTWndRd3I0X3dtRmZTbkE2cjdMSFY4cnlwSGRLX3ZKRHo4bmRla3NSTmtFbVgwSGVlUWFEUkI1dVFXNWVKZ1VScw?oc=5"
+   "dt": "16 ديسمبر 2026",
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9GOEpiMG52aFl0RjZGYVVrV0tCRDQ2R2ZqZlVWdUx1VzFHeVB6WVd0eEpNbmV5MGVJVVktT3Z2Nm8?oc=5"
   }
  ]
 }
