@@ -24,7 +24,7 @@
 
 /* ===== hub tiles ===== */
 .hub{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:640px;margin:0 auto}
-.hubt{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1;cursor:pointer;border:0;padding:0;font-family:inherit;background:#000;box-shadow:0 12px 30px rgba(0,0,0,.18);transition:transform .25s}
+.hubt{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1;cursor:pointer;border:0;padding:0;font-family:inherit;background:#e3dbd5;box-shadow:0 12px 30px rgba(49,31,26,.16);transition:transform .25s}
 .hubt:hover,.hubt:focus-visible{transform:translateY(-4px)}
 .hubt img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .hubt:hover img{transform:scale(1.05)}
@@ -140,10 +140,10 @@ body{padding-bottom:0!important}.toTop{bottom:24px!important}
 .sbtns button{font:inherit;font-weight:600;font-size:.9rem;border-radius:12px;padding:9px 18px;cursor:pointer;border:1px solid var(--gold);background:var(--gold);color:#fbf7f3}
 .sbtns button+button{background:none;color:var(--gold)}
 
-.hubt .hcap{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;text-align:right;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(to top,rgba(0,0,0,.92) 35%,transparent);pointer-events:none;direction:rtl}
+.hubt .hcap{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;text-align:right;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(to top,rgba(227,219,213,.95) 35%,transparent);pointer-events:none;direction:rtl}
 .hubt .hcap i{width:34px;height:3px;border-radius:3px;background:var(--gold);margin-bottom:8px}
-.hubt .hcap b{color:#fff;font-size:clamp(1.15rem,5vw,1.5rem);line-height:1.25;font-weight:600}
-.hubt .hcap small{color:rgba(255,255,255,.8);font-size:.78rem;margin-top:2px}
+.hubt .hcap b{color:#311f1a;font-size:clamp(1.15rem,5vw,1.5rem);line-height:1.25;font-weight:600}
+.hubt .hcap small{color:#7d6f68;font-size:.78rem;margin-top:2px}
 .hubt.wide .hcap{padding-bottom:18px}
 #mklink .smart{margin-bottom:0}
 .tcard .e img{width:34px;height:34px}
@@ -878,16 +878,16 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
   <section id="hub" class="reveal in">
     <div class="head hm"><div class="ht"><h2>الأقسام</h2><p>اختر القسم اللي يهمك</p></div><img class="masc" src="wall/char/mw-arms.png" alt="" loading="lazy"></div>
     <div class="hub bento">
-      <button type="button" class="hubt tall" data-open="works" aria-label="أعمالي"><img src="wall/hub/p-works.jpg" alt="أعمالي" loading="lazy"></button>
-      <button type="button" class="hubt sq" data-open="tips" aria-label="أسرار الآيفون"><img src="wall/hub/p-tips.jpg" alt="أسرار الآيفون" loading="lazy"></button>
-      <button type="button" class="hubt sq" data-open="apps" aria-label="تطبيقات مميزة"><img src="wall/hub/p-apps.jpg" alt="تطبيقات مميزة" loading="lazy"></button>
-      <button type="button" class="hubt wide" data-open="webapps" aria-label="تطبيقات ويب"><img src="wall/hub/p-webapps.jpg" alt="تطبيقات ويب" loading="lazy"><span class="hcap"><i></i><b>تطبيقات ويب</b><small>تشتغل من المتصفح مباشرة</small></span></button>
-      <button type="button" class="hubt sq" data-open="walls" aria-label="خلفيات آيفون"><img src="wall/hub/p-walls.jpg" alt="خلفيات آيفون" loading="lazy"></button>
-      <button type="button" class="hubt sq" data-open="tools" aria-label="أدواتي"><img src="wall/hub/p-tools.jpg" alt="أدواتي" loading="lazy"><span class="hcap"><i></i><b>أدواتي</b><small>أستخدمها في شغلي</small></span></button>
-      <button type="button" class="hubt tall" data-open="about" aria-label="بعض ستورياتي"><img src="wall/hub/p-stories.jpg" alt="بعض ستورياتي" loading="lazy"></button>
-      <button type="button" class="hubt sq" data-open="products" aria-label="منتجات مختارة"><img src="wall/hub/p-products.jpg" alt="منتجات مختارة" loading="lazy"></button>
-      <button type="button" class="hubt sq" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/p-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
-      <button type="button" class="hubt wide" data-open="skills" aria-label="مهاراتي مع Claude"><img src="wall/hub/p-skills.jpg" alt="مهاراتي مع Claude" loading="lazy"></button>
+      <button type="button" class="hubt tall" data-open="works" aria-label="أعمالي"><img src="wall/hub/q-works.jpg" alt="أعمالي" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="tips" aria-label="أسرار الآيفون"><img src="wall/hub/q-tips.jpg" alt="أسرار الآيفون" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="apps" aria-label="تطبيقات مميزة"><img src="wall/hub/q-apps.jpg" alt="تطبيقات مميزة" loading="lazy"></button>
+      <button type="button" class="hubt wide" data-open="webapps" aria-label="تطبيقات ويب"><img src="wall/hub/q-webapps.jpg" alt="تطبيقات ويب" loading="lazy"><span class="hcap"><i></i><b>تطبيقات ويب</b><small>تشتغل من المتصفح مباشرة</small></span></button>
+      <button type="button" class="hubt sq" data-open="walls" aria-label="خلفيات آيفون"><img src="wall/hub/q-walls.jpg" alt="خلفيات آيفون" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="tools" aria-label="أدواتي"><img src="wall/hub/q-tools.jpg" alt="أدواتي" loading="lazy"><span class="hcap"><i></i><b>أدواتي</b><small>أستخدمها في شغلي</small></span></button>
+      <button type="button" class="hubt tall" data-open="about" aria-label="بعض ستورياتي"><img src="wall/hub/q-stories.jpg" alt="بعض ستورياتي" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="products" aria-label="منتجات مختارة"><img src="wall/hub/q-products.jpg" alt="منتجات مختارة" loading="lazy"></button>
+      <button type="button" class="hubt sq" data-open="services" aria-label="اطلب خدمتك"><img src="wall/hub/q-services.jpg" alt="اطلب خدمتك" loading="lazy"></button>
+      <button type="button" class="hubt wide" data-open="skills" aria-label="مهاراتي مع Claude"><img src="wall/hub/q-skills.jpg" alt="مهاراتي مع Claude" loading="lazy"></button>
     </div>
     <a class="artlnk" href="/articles/"><span>📝</span><div><b>المقالات والشروحات</b><small>شروحات بسيطة بالعربي عن الأدوات والذكاء الاصطناعي</small></div><i>←</i></a>
   </section>
