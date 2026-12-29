@@ -1,69 +1,45 @@
 {
- "updated": "28 ديسمبر 2026",
+ "updated": "29 ديسمبر 2026",
  "items": [
   {
+   "k": "def",
+   "t": "التحالف يحذّر من حساب يدعي ارتباطه بقيادة القوات المشتركة",
+   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
+   "dt": "29 ديسمبر 2026",
+   "src": "الشرق الأوسط",
+   "u": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQMUhLS1doVklOam4tR1FrcWtUUUtQb2Q3bDl3bHh1VmdybTUzSVNvMEZlNzZCbUVjT1hKWUFBRTFnbXl4LXk5a3hrS1RJeXBsV1JDc3RzcEt2bENPb2ppUHZmX2dIeEVMT2Z3RS1aaFI2aWN5a1R5QnYyNDBqWDJXSU1xeG12ZFRPQklQaUs4WklTNFU4Q2lJRTZFZU53aGpyb2lJTFoxdDJERXl2WVUydGxabll1Y1NoNGtKUkNSN3ZUY3doTWdKS0lnNEJZd0F1d3dtMzVwR1RzanBGbmFjWk5IdE5fVWF4Z05IZU5nd3phNGlsQW1kSDFxWUdPWGJxZE1NMDNYTWFGYUFHTlZKa2pBdmxxRHUzZHZXa3I3aV8ycF8wM2NxSWI3alZQUGhhOTR3c3lqVkpSMVVXV1dYZ0NqWi1KSm1SdVFGRTNvbFl1Ny1FQnJ5blktb0g1M0pSWjhOLTlYZ1oyemFUTjB2dW13NGR3bEd3VzN5MXUxSGJaU045ZzBmZWU4SXlDd1NQV2dKWkFqaDF1OGpENnh6YWRlM3hoemc0ZE5oUENObkJESTNPWHZMS29kV1liWWM2clp3N21zYkRHRkZnN0c2Znplb0RzZzZSZkFoMFpnb2RIVkpPZndPNkl0T3ZKckJVUXRFRjRDVXBOcXhPUUZzRTItRW8tXzdtSjB2dmRXc01LNllZT2hUbGFzNnpuOU4zck9JcDlNODlFX1NiT2w2Tlo5QVl6eFRnSDRyU05ZYzUwa1plS0RXNklVT1otTXhIRENuNUl5Mkh2OEpWdWJ1NWI3WGJObDg?oc=5"
+  },
+  {
    "k": "tech",
-   "t": "تحديث iOS 27.3 يعزز مهام سيري في أجهزة آيفون الحديثة",
+   "t": "4 هواتف آيفون مهددة بفقدان تحديث iOS 28.. هل جهازك بينها؟",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "28 ديسمبر 2026",
-   "src": "annahar.com",
-   "u": "https://news.google.com/rss/articles/CBMiswNBVV95cUxObUd0TnpxdXdsbF9kcncwSU1yRGxEZDZUTHB4VW5TNkdnMGNDTjgxRkI2UG8yNnYwSjBiTm1JeFdiVzh2OHdOUWZJZnVid1FlalBjeWpZNkYwcHZTNW5zQnFXRVMxQzBpazdzLURJRmMzWlI5eWUzODI0X0dIcThmR3ZieTdTSTlSeU9XNDlxWE83VjdHdXhVRkthVFZDUGZqbU5Pb3M0a3ZDNVpCZkIxZmxUb0N0b3l0dXdDMFlRWjZaWjBHUVBNVDV1X0pqN2pvYlNyd2lTOEVZSk1JY3RJXzNpeHl2NHBzQ2NmbVh5RmV3N1I1WXByWjRSNm9SbXFZTXUxQWZ5c0hra1BxVWNWMkdpenRjSURsaTVuUE5fcUVReUZvcE42UXplSWd5MVB4bDl2bUtFM25ZQTlXWXVjOEFEd3lzazNDZmJrUmo2UWtGT2Y4U2RkSS1MZHJNWnVNNjhWb0tTWWhlVExHd09melBONTk1YUY1UERNQi1XbmNwdmFkTk92V2hWR2luR0RFVnh0ci05NElWb0ZVYVVIeThKVUpVYmlOMWJTS25xZmIxREU?oc=5"
+   "src": "صحيفة الخليج",
+   "u": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxOeWdlNlNjOVpzOFRKZWVIbzBLNThOTGlsUGdmT2lBYUlpRUk2VUREVU9GM3F1WTRGa1ZKT1BDbldqanF6S0dPRjd0TG4wU1RTanBKbjRrajgzT0E1YWNTcUUxZ3pqYW9NTmR5dVNPS2RRQ0UxckhOZm80Y2QyNk00N0liSm15Y0dIT282clZmU2VSVXBVb0cwNm9FTzg0aWJIb3dpMG9HVGp2Z0tyTnRmSDFhcm5tVXhOUjhEM29hVjV6ODJQNlNYY0dTdWp2cVBKQk0wQll3TjRPbzVhMEdodVVuU3g4U0hNLUhQeGF2NUt2alNTWFFYcVZSY05JWTJlNU8xN1VMZFlxT0J1U1pKRE4xNDY0ZzcxNEd2UUZRNzYtN0c4NlZnM0tnWkZfd2l5U0dSNEdJc1ZSR2tuVGx6YkRQdGU0ODl5Z1otaDRzbU5IM1pQeHEzYmVRNFhpbGdRV2dkTmtvZUVjdDQ0MW9Fb2E1X1BCMkZjLWljcUp2ZThMM3BWUVhqOGZPeUtERVZPa2lMOEpSWE1YWDBnd2lyOTRaUlFWSnFENnFaMU9FZjV3VjY4X2pDeWFCQjVTLTRMVnFhSkxBNVdnUU5zU08tSmRvZTIxSGttZlpUNS05aTc4MmVhbUlFTFNzN18?oc=5"
   },
   {
-   "k": "ai",
-   "t": "هجمات الذكاء الاصطناعي تدفع البنوك العالمية لتخصيص ميزانيات للأمن السيبراني",
+   "k": "sa",
+   "t": "مركز الملك سلمان للإغاثة ينفّذ مشروع \"نور السعودية\" الطبي التطوعي لمكافحة العمى بمحافظة تعز",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "28 ديسمبر 2026",
-   "src": "الجزيرة نت",
-   "u": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQUFNEbFlKLWs3U0xOY3E2VnFjMldiVGJkMkkyVlJBdWlOM1ZiNE5YMXRPZTBxVkFKS2pwcjBYT04wLUZIT3dlRE9tMml0RlF2MllaVUwwcFNpWkl2bVA0Zld5S09DMTNmWHZLZUlZTkdFRjVpVk5FWmtvSlQzOHFnVUw0UmdsYkpvRklHLU5ldFA1Z0hlNU9Belp1QW9MS1d5aGdkTGpLVXk2NmtKcWZmM3JQSDdfZnVIVXA1d0xXbU1CeTkxVktuOXk2UWZyOVpTamt2U0czWWQxWmxtMkZiNTRzd1JBNnhOMkFHRzlFLW9LVGxTb2xRNlhTdlg5dEdfX1hmcGl2LTF4a2ZYMUJ6SU1XT0E5alRnbTZGaGVobnM2ZmxSS0xBeGloVEhlSF9GTHN5SlVHMDlMeVY0TmN3aDVHQ2dwVExMUjFudUNRU3E?oc=5"
+   "src": "وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RUjJDanQ4dC1aZmFrNks5MXRtY1FneE1MVzUxOC16YzJfSEFrZ3JsVUUtanhSYzJzd3R3UnMxRGZTa3E2QVE?oc=5"
   },
   {
-   "k": "ai",
-   "t": "عام 2026 التقني: حين انتقل الذكاء الاصطناعي من الحوار إلى التنفيذ",
+   "k": "tech",
+   "t": "تقنية جديدة قد تتيح علاج سرطان الثدي المبكر دون جراحة",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "28 ديسمبر 2026",
    "src": "الشرق الأوسط",
-   "u": "https://news.google.com/rss/articles/CBMirARBVV95cUxQNTJ4R3BBdVAtOXBnNXo0ZUNRQ25pWTVMbVBIWGVGUmdZVHhHMnh0SXpwbDJiZE5HblZwSHFsS0J1a2dhZ0VIaEVfczMxZHA2SzQzZXFFQ09NWkJwVy1qSlhzZUNFY3VwNDlsc2dZOXQyamZGRHBrUHNTZ3BwbnI2ZU5RX2w2eWV6TEdlMUl6bkNyS2pLalktdjY3ZXRKRmdLMTY2RXVvU18tU2RMTlV1RDBlanNIZlB0SzJpcFVNbUhtbjRneUtYbDhERW5NcTV3cGNYTHVLVDBpREtZMEJsbllLVC0xZF9vNWJDQWl5VDZ1dFRKZWktMlpKa3lZM0VtalBPNGE1ZmxOZGE2RkpNV1ZoNWhITFhIMi1ON3JWbEZqUEt2MHRyOGgwcDBuNV9yN3JhV2E5bFdPZUpPblp3R3R5Y2M5Z2xYb0R5UDVMNUUyOXZSSjMxbEhXNGllY214VUtkbm5PZTRTdDJrZFZMQUJUandkaHBwbnFLRTZkN3hYQmUxRDNyT2VCS1p6TmxILVVMRzZRSWpDMjl6ekw2eWJBT0x6S2pxNXM5eF9mbHRUWnd1VjhiOWJYT0VNLVhuUm1xUnA3dHBIdFFMSmVDYlQwR1hldHZxYWhiMnhqYzBqOTd4S25xbkZXNGduVkpCcGI1WjdVSVpuQ1ZXc0lPN2xsSExCbnlsamFBcjNOMEJiY2xXWjdEMmh3bUdrbW5VODh3RHV2a2l1cFdt?oc=5"
-  },
-  {
-   "k": "ai",
-   "t": "مساعدو الذكاء الاصطناعي لن ينتظروا أوامرك.. ودراسة تحذر من تدخلهم المبكر",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "28 ديسمبر 2026",
-   "src": "العربية",
-   "u": "https://news.google.com/rss/articles/CBMikgVBVV95cUxPNEdWejc1WGNvblpOVW1VTFBCRVBaa3ZpN1o3dDh1Q1ZYM0RsdnpFczhzeUxwY2xFWnZOLWs4aWZYMkEzZzhhMW40N0VSdGdxUUFMY21ac1d6VHlvTzNNZ2pHR3BUakU0eVFsM3pRT0pyaFZ1bjhrYTNLTVJGNi13aDFMM0FvZjJXODRNcWVQZ3ZlTTVhcFJ5dE5LYUlqd2RrdUhjamZzUHNGak13THF2ZXFyd25Fc0xhVVcyaUZjcUxoMUhMX2c0OTRKOC1SdEl4LVUtWVd2MG1DLVlxSVBoM0dselhaUkxoNlZxbWZqa2RBb3RzU2ZMYmMtY1dkSzExQ1U1MmxLb0JlMzZpMEFwNTJvVTJYdkdnY0R6Um5UeEF2cWhDSWZ0SGIzM3dkMThhN0l3SGtJeEwxZG1feGxsc0pVeGc5R09TQnlJQ0Q0MUhQVkU1R2ZaQmFjSzRRRk1SOEJLTVFuNlVGX2swV2g3QVQ5YWZRWFd2STg2TldlUjBlcmpjUk9nS3hHMHpXMV9KTnlST3dBc2FZbGpCTG1sdDl4YnFjdUd4RFJNdDlLbWlJOWw1R3gybzVZcTRabGtCcDFqenV1Q1JxMmo1aExJdDd0Q09WNk5mQ3Z5QUNNRXlQOWdwb1FNck9yd2F5YkZaWEJncjFsb1dHSmxwT3lweGdkQ2VmRjJFa1ZGZEJBcFZIb09Pa1JwUG5UbFJVbVE3MXVfR1dfVzdpeHYwejlyZ0dvZzNOcjVWMV8wZjBwcHpXYzZpWW05ZG9acThHWGtzb2JtcVJzTjhYUmdHTE9ZNFhBb0hTUXQ0UjFkNEx5eHR5eHdEdU10c2RuN2VPdTRQX0NWWWltRWdfSmRjV0FnbDZR0gGXBUFVX3lxTFBidXliR3pDRGpJd1BUbjVwTTlBdUo2cm81Mzd2TnNCOFc1NHNQVmR0Z2Y3SmhfYmMwdVlocVdScFNPMXRST0xwblJYUXZfM0NDNTN0dXBuN25HOE5fYURnbVlWRVZHWnpENWxEay1TcFBZZDZWMEZNNG1DelRQckV5OXBPVGh5d3BZbXA2bG1JMU1sTWtzZGMwMmJMMVFkNC1GR0VQSC0zMXZHZ21tN3VYRkZMNUJzY3NNWDIwR2I5VTN4dkJ6UXpQSmY1SlEwXzByTW5jWTUzUE8wakFVZHk2ZlphdVNvWnU4LTBHZmlPRWhNYXp2RUJVWEREWkRqRGx0RGFrV2pta29iUmozWjJyUW9oNFUzV0pHUURJanNBazlMcFNndmlicU1uUTA3MEdxUFczMlhUZlhydjZMbDY5TXR0SHptTHNCekNvV1dmeGFwUFVYN19reFNNSjlWS0pTQjNVbU9na1JVaUZ1YjFkQ3dXSldvM2xHaEl0U202dUxlRTZVNU9jLUhuMzVjZXVRLXh0LTF3TmVoRmRHbDRORjlrQ2E0S252YVp3aG1WRU9tUEgyaXFLeURBaF90R2xNbkI3dEIxX3oxeEZQSDZDcWtNWU8xZ0ZGOEVSUkNScUpCNUNHa3pDQ21xZmtXQXV3UFpvZDhBdlVDLVAwc1V1WkhIMExwVl9WYTE0ZlBfRWYtdC1HeDZMSjJxclcxeUVJUl96a2czX0h6OTlZYUU5LVJsajVvdGxNelpKeWRkY0R1azl0NGFCVTRfUHRrcmU0Mm40dVZCZWVtSFE4Q0tUT0lPbVlleXJpWGhWaWZySHh3NGh3cmxlVnljRFVTd1NONDU4WEFKSkFhbkViRjhhXzI0eTRtVQ?oc=5"
-  },
-  {
-   "k": "ai",
-   "t": "\"هيوماين\" تسجل أسرع معدل سرعة استجابة بين خدمات الذكاء الاصطناعي في السعودية",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "28 ديسمبر 2026",
-   "src": "الاقتصادية",
-   "u": "https://news.google.com/rss/articles/CBMipAVBVV95cUxQUHVadzNUVUJySVNpSHR0NnRKVGJVS3c2UktxanNPTE9ZVjJZS3RnTlFuWDdBQTZyNDJ0ZnhCWXFVeUJBS2V0R2JRYkk5WmtWSTFzTHJtUUZVbGdlTldaMms1YUd0RV8zR3FKWkE0ZFdwQkF1R2pyNGhsdkVvZHpsdEFUTUVLNmt2amhMaTlWTkZTQWtROVFlMzU2Rl9kc0Q1cTEzbHlqZXNKRVZCU2lIQ3VGNk5udFNtdXRZaVpLY3Jjb3JQV0lUdVJkQUhnRWFSY0RsZldwVk4xVnNwUk5FN2E0elZCbmdCU3V1cnFwc2JfRl9NQjNsOExGc1dlUGtrNVhEU3UwSTNJU3ZVdkk4eU1QRkVGSEhKNGlMb0NOVk9DYU4tRXZoNlQwQ1VNVmNBNnJNbjBhelg5dVdfRkdEd3V5TmtRT0VpbXJFaEk2OXZMOEdrckJiRlNRcldnaGl2LVZLWkd5ZDZ5RkwxelF1WDRkN3Y4ajFRV0JVa1V5UVFWaEI3VWV2N1RTTzM4NFlib3daTlJsMDJrTkt0VzRkNE95T1E2MGY0MmRFQjFBMG1mT3ZpdU0wQzhWOG8zQWpvZThwY2U2LWk4WmFGUC1OUE5ELTdkLUxRR1U2YnZQT2NpM0VaQ2RQMjZlajEyV0dzNk92bnRwbmxpU2pESk5OSXVhSHNBeVAtUzNvd0lRdHdPcnVBNE1EY2pvTzJlcmFnMmU0R0FRLTlZakJFSFdndDRLcThTcjYwUms1YlZyRy1HZk1FSU9uWlBsN2RyTjVrV013M01qYlBRTTVpMUY5TUY5SFI3SUJ2QjdHeHpqSFF6bG1tZHdkOEFRWmd6M2lSQnNtVUJiaUprX1hRODYycC1Ra18xUUFmemVscFJuY1dFNmRn?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5"
   },
   {
    "k": "sa",
-   "t": "اجتماعي / أمير المنطقة الشرقية يرعى ملتقى المسؤولية الاجتماعية بالأحساء",
+   "t": "أمير حائل يرأس الاجتماع الدوري لمحافظي المنطقة",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "28 ديسمبر 2026",
    "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IejJ4dFo1WXFTUDhHV25Gb2JEQTN1QXlfZk0zbVFNeENTb1g3bTMwOUtqQlpSb1dmZFNOcjdXckJzOVBoZUE?oc=5"
-  },
-  {
-   "k": "sa",
-   "t": "صحي / أمير منطقة القصيم يدشّن جائزة الأداء الصحي المتميز",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "28 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5yTjhSRVh5STRqaDVwaWpWbE1pdVJVYl91QjZpQTg3RU9jOHlwenV5TkdncnBjVmNqcnpPT2pXOVhZQUUwQUE?oc=5"
-  },
-  {
-   "k": "tech",
-   "t": "5 ميزات جديدة تصل هواتف أندرويد في ديسمبر 2026.. أبرزها المشاركة باللمس",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "28 ديسمبر 2026",
-   "src": "فلسطين أون لاين",
-   "u": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNSzNrZkdkS2E3ZXdFbDNqV1V6RWUzX0pFUGZoZmJid1Y4cEJyRDZreXN5eXQyRDFFX3U2WDdWRXhZLXpEaGNfM05QWVZJRWl0eWdJb21WWEFWUXk1RmJ5YlpscXY0bzZOMFJXaWNKamE4SEdzUHhQalliQmxzSHlFRjBGTF9abXhZa2kyOTBydVZlWllsdmhZLVREbzNGMUdhaS1CdUQybmdDTE1adkRqdUpLQjd4UEZqX2tIYWxnZjZJQThsOFQ4V253NXdob0cyX1I4NDZFWDdtbEtwcmpYOURJSHp5R0x5Y3gwTHpjMHZMUHlCNEgweHpYTlB5TzRWVUV0dW15SzlOZ25xNVV1YnhraDZCSVdkQUdNNnMzS1NfWU1KcDlkNGJWSk00T1UwZmdHZGRVWV9hLVFNREpDUHRGNFVCS2s5UUtoNXRCN0ZrR2xIcFppNERLOGZUSTVnTFktY2pDV1VacWtRMWp2dzRHckFIdWlNZ0RUTEdwZnpObktVdnVzX2VCT2NVdTVQOUZLYVVvaW9VOTJUbnhNWWNBeUowYTFzWUY5RDlzSVN2bnJDa1hCTHd5YThaTHR5bVNkTmJvTmc2cV9YU1NJcDdUbERUcll5TTZxeEpGenNLWUplSWtJUQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnTUVOVEJfTXhNSnY3SXNHcklqVkl1bmJHQjB2YXBrWnYwQTB2MzBLYm9EQ2hPMDJENkJuMGlwakJsSHpiaVE?oc=5"
   },
   {
    "k": "sa",
@@ -75,11 +51,11 @@
   },
   {
    "k": "sa",
-   "t": "جدة.. ذاكرة الأغنية السعودية في حوار بين الفنون والأدب",
+   "t": "علوم وتقنيات / المنتخبات العلمية السعودية تحصد 144 جائزة دولية وتحقق إنجازات نوعية ومراكز متقدمة عالميًا في 2026",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
    "dt": "28 ديسمبر 2026",
    "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oOTM0a2V2aE9QMG1BNDRPakxRdkZXbTRsaE1GYlFTQlF6RTNkUUp6UHRyWFl1eVBQU3NGbTd3eXpmMlJOZlIzcEJn?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBtUUhpWDM1ZEFFVks1M083bktkNUF4YzN4X25RLXl2YnRFNmdhd3ZmdXpJSWltZHBtWHJGVF9YS2U3aVhLMEE?oc=5"
   },
   {
    "k": "tech",
@@ -98,20 +74,12 @@
    "u": "https://news.google.com/rss/articles/CBMi_gZBVV95cUxNeDRnNW1QaC1kZTJTTG5CRUNnSnJ6NE15eUNrdjlONXVNUDJWRm9hTkF0MTVjc2JUdmk2MHJDTmdvS0dJcDEyRHJtQktyUFh0V2l4c2RTemFNdkh3WXFXOGdXS09Eb21uRTNDV0dxMlVmaUNTQmQxVFp1UVpSRFNWamZzNnY2dnNPelphSXctSVdHZ2YyeHZvODdDcUFuUDVKVUlpQUZybzBoXzA3OHRKOUFtTlpwTHpyS2laM3lPbEhpZDhNRUJ5dGNnbzdVZEJhLWlXdllBVklvLVlFZlNWTnN6RkJWeDE3MHZoS1hoVlV2UFR6Q0FiX3ZhWF9xMnNQeVNXNmhWVkZaVmZYRU5rYktQVExjODlUc2dqY2ZRN0hla3dHYUJoNnFZMkpZNnVvOTUza1VCbWpmeklLdHRXbWQ2OVlEdGVxSWFFTEkwWGZRSXRwUEZmVXVwTVFwRFdVdzJDSGluUERWR0RQRGpGMjYyMlRKTVFZN29KOUV5V2pyenIwSEZnM0ttQ2xoSVg2RWNIanh5Q0ZPNGFraXN6YmplMkthaGpnbER0bzcwd3pGTlNQcWUzaGxoR1BvdXJ5VGRyTHNVd2FNYWJNTDROY0h3Z3JndDFjbXlCZjZnbl9tenZiVlhxelgzdWFPMXpaaEVlSC1PU0VTSTFRQ0M0My04Y3F3eDNGUzVxUXBMd3dzaUtjZDBfNjItRHg4NWgtTWdSLTRna3doYnlzTGJrTlhELWlxdTNhRWRhQ0FnLU5KSjhfVHJ3aXNZbFh0N2Z2a3UwRnBCcGRBekhTZWFSdlZuUkFHTVpBQUE0emUxVjZxUnFsemV5Q3p3d3VTWlV6TXBVbGZFN1dBT2lOUHZMN29TR1ZCVnRfb1pXOW9ya2YxekljWXY5N3JBdDRJX1NuVFBVaFM2eXV1QmpiTXItSlhJXzNDbW84MFRMYUZ0c1IyN1B6RnVraGMwY3NtaFVNYnpEdDJWZnhwQ1V1NjBNV2VLcmdOV09WYjRKT2hhT18yOFF2YmtZWmt6ZzFva3NabDVpdHFnbGZkNVdmcjM5dFhab1VCaW5Ha005SkRCUU4zRzFXeFlFRUFBYkxvbEJsU00zYmoydndvRXpDVlVtN3JJdWp1QUdTSVEwTFFUNW9LT2xCZUFyM2otcXhBV0xQRk9WVVBKa3BWYnBUSFE?oc=5"
   },
   {
-   "k": "def",
-   "t": "التحالف: الدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة وطائرة مسيرة باتجاه منطقة الري",
-   "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "28 ديسمبر 2026",
-   "src": "وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80R1M4S2pnMVZhN0NXWkxReWh1ZWNUMnJFZmNDOTJuUHV5Qmh2dlFIZk56ZnBzeEhTUUxRTjRBR0dFTS04X2c?oc=5"
-  },
-  {
    "k": "ent",
-   "t": "موزيتي: ضحيت بعطلتي من أجل موسم الرياض.. وفوجئت بشعبيتي في السعودية",
+   "t": "الاتحاد ونيوم.. المباراة الأطول لعباً في دوري روشن",
    "d": "اضغط «اقرأ الخبر» لقراءة التفاصيل كاملة من المصدر.",
-   "dt": "28 ديسمبر 2026",
-   "src": "Howl.link",
-   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FZ3hNMTB0MXZRSWRDSkZYdHNkdUJzV0dxb2lBTGV4Uk4xQXlZVXNWeXZnMGY1V284Qmpn?oc=5"
+   "dt": "27 ديسمبر 2026",
+   "src": "عكاظ",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PQVBBLUpEeldxZ0dFVkJranhNelpuYm9rYXB1Z1ZJWnlxY1Q1dC01QnhMR0VrQ214YmlhdEVhamhUTTU4R2pFMTFXckdBdlVDMXfSAVRBVV95cUxNOG85SlowRTVWcXNXeGY5cWpJUTAxMDZCbGtMUy1sNnRWQ3FGXzExR2cwY3hCb1gyYkx0Y1V6VkpjcW1CTkRLT2dmNVd2UDZWMTV3SUk?oc=5"
   }
  ]
 }
